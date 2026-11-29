@@ -1,27 +1,52 @@
-#include "binary_io.h"
-#include "verify.h"
-#include "../utils/timer.h"
-#include <limits.h>
+#define _POSIX_C_SOURCE 200809L
+
 #include <mpi.h>
 #include <omp.h>
-#include <stdio.h>
-#include <stdlib.h>
+#include <cstdio>
+#include <cstdlib>
+#include <cstring>
 #include <vector>
 
-using namespace std;
+#include "../utils/file.h"
 
-void matmul_hybrid_local_ikj(const Matrix* A_local, const Matrix* B, Matrix* C_local) {
-    int rows = A_local->rows;
-    int k    = A_local->cols;
-    int n    = B->cols;
+static int parse_manual_arguments(int argc, char **argv, int *matrix_size, int *verify)
+{
+    (void)parse_arguments;
+    int check_requested = argc > 1 && strcmp(argv[argc - 1], "--check") == 0;
+    int value_count = argc - 1 - (check_requested ? 1 : 0);
+    if (value_count != 1) {
+        fprintf(stderr, "Usage: %s N [--check]\n", argv[0]);
+        return 0;
+    }
+
+    int size = parse_positive_int(argv[1]);
+    if (size == 0) {
+        fprintf(stderr, "N must be a positive integer that fits in an int.\n");
+        return 0;
+    }
+    if (size > INT_MAX / size) {
+        fprintf(stderr, "N is too large for the matrix index type.\n");
+        return 0;
+    }
+
+    *matrix_size = size;
+    *verify = check_requested;
+    return 1;
+}
+
+static void matmul_hybrid_local_ikj(const Matrix *A_local, const Matrix *B, Matrix *C_local)
+{
+    const int m = A_local->rows;
+    const int k = A_local->cols;
+    const int n = B->cols;
 
     #pragma omp parallel for schedule(static)
-    for (int i = 0; i < rows; i++) {
-        double* c_row = &MAT_AT(C_local, i, 0);
-        const double* a_row = &MAT_AT(A_local, i, 0);
+    for (int i = 0; i < m; i++) {
+        double * __restrict__ c_row = &C_local->data[(size_t)i * n];
+        const double * __restrict__ a_row = &A_local->data[(size_t)i * k];
         for (int p = 0; p < k; p++) {
-            double a_ip = a_row[p];
-            const double* b_row = &MAT_AT(B, p, 0);
+            const double a_ip = a_row[p];
+            const double * __restrict__ b_row = &B->data[(size_t)p * n];
             for (int j = 0; j < n; j++) {
                 c_row[j] += a_ip * b_row[j];
             }
@@ -29,162 +54,122 @@ void matmul_hybrid_local_ikj(const Matrix* A_local, const Matrix* B, Matrix* C_l
     }
 }
 
-int main(int argc, char *argv[]) {
-    int provided = 0;
-    MPI_Init_thread(&argc, &argv, MPI_THREAD_FUNNELED, &provided);
+static Matrix *manual_multiply_hybrid(const Matrix *a, const Matrix *b, MPI_Comm comm)
+{
+    int world_rank = 0, world_size = 1;
+    MPI_Comm_rank(comm, &world_rank);
+    MPI_Comm_size(comm, &world_size);
 
-    int rank = 0, size = 1;
-    MPI_Comm_rank(MPI_COMM_WORLD, &rank);
-    MPI_Comm_size(MPI_COMM_WORLD, &size);
+    int n = (world_rank == 0 && a) ? a->rows : 0;
+    MPI_Bcast(&n, 1, MPI_INT, 0, comm);
 
-    if (provided < MPI_THREAD_FUNNELED && rank == 0) {
-        fprintf(stderr, "Warning: MPI does not guarantee MPI_THREAD_FUNNELED.\n");
-    }
+    int base_rows = n / world_size;
+    int rem = n % world_size;
+    int local_rows = base_rows + (world_rank < rem ? 1 : 0);
+    int local_elems = local_rows * n;
 
-    if (argc < 3) {
-        if (rank == 0) {
-            fprintf(stderr,
-                    "Usage: mpirun -np <P> %s <N> <threads_per_rank> [verify:0|1] [bin_prefix]\n",
-                    argv[0]);
-        }
-        MPI_Finalize();
-        return 1;
-    }
-
-    const int N = atoi(argv[1]);
-    const int threads_per_rank = atoi(argv[2]);
-    const int do_verify = (argc >= 4) ? atoi(argv[3]) : 0;
-    const char *bin_prefix = (argc >= 5) ? argv[4] : "";
-
-    if (N <= 0 || threads_per_rank <= 0 || (long long)N * N > INT_MAX) {
-        if (rank == 0) {
-            fprintf(stderr, "Error: Invalid N or threads_per_rank.\n");
-        }
-        MPI_Finalize();
-        return 1;
-    }
-
-    omp_set_num_threads(threads_per_rank);
-
-    MPI_Barrier(MPI_COMM_WORLD);
-    const double t_total_start = timer_now();
-
-    vector<int> numEle(size), Start(size);
-    int temp = N / size;
-    int rem  = N % size;
-    int offset = 0;
-    for (int i = 0; i < size; i++) {
-        int row = temp + (i < rem ? 1 : 0);
-        numEle[i] = row * N;
-        Start[i] = offset * N;
-        offset += row;
-    }
-
-    const int local_rows  = temp + (rank < rem ? 1 : 0);
-    const int local_elems = numEle[rank];
-
-    Matrix* A = NULL;
-    Matrix* B = NULL;
-    Matrix* C = NULL;
-    int local_check = 1;
-
-    if (rank == 0) {
-        if (!mat_load_or_generate_pair(N, bin_prefix, 42, &A, &B)) {
-            local_check = 0;
-        } 
-        else {
-            C = mat_create(N, N);
-            if (!C) local_check = 0;
-        }
-    } 
-    else {
-        B = mat_create(N, N);
-        if (!B) local_check = 0;
-    }
-
-    Matrix* A_local = mat_create(local_rows > 0 ? local_rows : 1, N);
-    Matrix* C_local = mat_create(local_rows > 0 ? local_rows : 1, N);
-    if (!A_local || !C_local) {
-        local_check = 0;
-    } 
-    else {
-        A_local->rows = local_rows;
-        C_local->rows = local_rows;
-    }
-
-    int all_check = 1;
-    MPI_Allreduce(&local_check, &all_check, 1, MPI_INT, MPI_MIN, MPI_COMM_WORLD);
-    if (!all_check) {
-        if (rank == 0) fprintf(stderr, "Error: Initialization or memory allocation failed.\n");
-        mat_free(A); mat_free(B); mat_free(C);
-        mat_free(A_local); mat_free(C_local);
-        MPI_Finalize();
-        return 1;
-    }
-
-    MPI_Barrier(MPI_COMM_WORLD);
-    const double t_comm1_start = timer_now();
-    MPI_Scatterv(A ? A->data : NULL, numEle.data(), Start.data(), MPI_DOUBLE,
-                 A_local->data, local_elems, MPI_DOUBLE, 0, MPI_COMM_WORLD);
-    MPI_Bcast(B->data, N * N, MPI_DOUBLE, 0, MPI_COMM_WORLD);
-    const double t_comm1_end = timer_now();
-
-    const double t_comp_start = timer_now();
-    matmul_hybrid_local_ikj(A_local, B, C_local);
-    const double t_comp_end = timer_now();
-
-    const double t_comm2_start = timer_now();
-    MPI_Gatherv(C_local->data, local_elems, MPI_DOUBLE,
-                C ? C->data : NULL, numEle.data(), Start.data(), MPI_DOUBLE,
-                0, MPI_COMM_WORLD);
-    const double t_comm2_end = timer_now();
-
-    if (rank == 0 && bin_prefix[0] != '\0') {
-        char pathC[512];
-        snprintf(pathC, sizeof(pathC), "%s_C_hybrid.bin", bin_prefix);
-        if (!mat_save_bin(pathC, C)) {
-            fprintf(stderr, "Warning: Failed to save %s.\n", pathC);
+    std::vector<int> counts;
+    std::vector<int> displs;
+    if (world_rank == 0) {
+        counts.resize(world_size);
+        displs.resize(world_size);
+        int offset = 0;
+        for (int r = 0; r < world_size; r++) {
+            int rows_r = base_rows + (r < rem ? 1 : 0);
+            counts[r] = rows_r * n;
+            displs[r] = offset;
+            offset += counts[r];
         }
     }
 
-    MPI_Barrier(MPI_COMM_WORLD);
-    const double t_total_end = timer_now();
+    Matrix *b_owned = (world_rank == 0) ? nullptr : mat_create(n, n);
+    Matrix *b_use   = (world_rank == 0) ? const_cast<Matrix *>(b) : b_owned;
+    Matrix *a_local = (local_rows > 0) ? mat_create(local_rows, n) : nullptr;
+    Matrix *c_local = (local_rows > 0) ? mat_create(local_rows, n) : nullptr;
+    Matrix *c       = (world_rank == 0) ? mat_create(n, n) : nullptr;
 
-    const double local_comm = (t_comm1_end - t_comm1_start) + (t_comm2_end - t_comm2_start);
-    const double local_comp = (t_comp_end - t_comp_start);
-    double max_comm = 0.0, max_comp = 0.0;
+    int local_ok = (b_use != nullptr) &&
+                   (local_rows == 0 || (a_local != nullptr && c_local != nullptr)) &&
+                   (world_rank != 0 || c != nullptr);
+    int all_ok = 0;
+    MPI_Allreduce(&local_ok, &all_ok, 1, MPI_INT, MPI_LAND, comm);
+    if (!all_ok) {
+        mat_free(b_owned);
+        mat_free(a_local);
+        mat_free(c_local);
+        mat_free(c);
+        return nullptr;
+    }
 
-    MPI_Reduce(&local_comm, &max_comm, 1, MPI_DOUBLE, MPI_MAX, 0, MPI_COMM_WORLD);
-    MPI_Reduce(&local_comp, &max_comp, 1, MPI_DOUBLE, MPI_MAX, 0, MPI_COMM_WORLD);
+    double dummy = 0.0;
+    MPI_Scatterv(world_rank == 0 ? a->data : nullptr,
+                 world_rank == 0 ? counts.data() : nullptr,
+                 world_rank == 0 ? displs.data() : nullptr,
+                 MPI_DOUBLE,
+                 a_local ? a_local->data : &dummy,
+                 local_elems, MPI_DOUBLE, 0, comm);
 
-    int exit_code = 0;
-    if (rank == 0) {
-        printf("MODE=HYBRID,N=%d,PROCS=%d,THREADS=%d,COMM_TIME=%.6f,COMP_TIME=%.6f,TOTAL_TIME=%.6f\n",
-               N, size, threads_per_rank, max_comm, max_comp, t_total_end - t_total_start);
+    MPI_Bcast(b_use->data, n * n, MPI_DOUBLE, 0, comm);
 
-        if (do_verify) {
-            int ok = 1;
-            if (N <= 512) {
-                Matrix *C_ref = mat_mul_naive(A, B);
-                const int eq = C_ref ? mat_equal(C, C_ref, 1e-9) : 0;
-                printf("[Verify Exact vs mat_mul_naive] %s\n", eq ? "PASS" : "FAIL");
-                mat_free(C_ref);
-                ok = ok && eq;
+    if (local_rows > 0) {
+        matmul_hybrid_local_ikj(a_local, b_use, c_local);
+    }
+
+    MPI_Gatherv(c_local ? c_local->data : &dummy,
+                local_elems, MPI_DOUBLE,
+                world_rank == 0 ? c->data : nullptr,
+                world_rank == 0 ? counts.data() : nullptr,
+                world_rank == 0 ? displs.data() : nullptr,
+                MPI_DOUBLE, 0, comm);
+
+    mat_free(b_owned);
+    mat_free(a_local);
+    mat_free(c_local);
+    return c;
+}
+
+int main(int argc, char **argv)
+{
+    MPI_Init(&argc, &argv);
+
+    int world_rank = 0, world_size = 1;
+    MPI_Comm_rank(MPI_COMM_WORLD, &world_rank);
+    MPI_Comm_size(MPI_COMM_WORLD, &world_size);
+
+    int threads_per_rank = omp_get_max_threads();
+    int n = 0, verify = 0, ok = 1;
+    Matrix *a = nullptr, *b = nullptr;
+    if (world_rank == 0) {
+        ok = parse_manual_arguments(argc, argv, &n, &verify);
+        if (ok) {
+            a = load_csv_matrix("A.csv", n);
+            b = load_csv_matrix("B.csv", n);
+            ok = (a != nullptr && b != nullptr);
+        }
+    }
+    MPI_Bcast(&ok, 1, MPI_INT, 0, MPI_COMM_WORLD);
+
+    if (ok) {
+        MPI_Barrier(MPI_COMM_WORLD);
+        double start = MPI_Wtime();
+        Matrix *c = manual_multiply_hybrid(a, b, MPI_COMM_WORLD);
+
+        if (world_rank == 0) {
+            printf("threads_per_rank=%d\n", threads_per_rank);
+            printf("N=%d ranks=%d multiplication_seconds=%.6f\n",
+                   n, world_size, MPI_Wtime() - start);
+            ok = (c != nullptr);
+            if (verify && ok) {
+                ok = check_result(a, b, c);
+                printf("Correctness check: %s\n", ok ? "PASS" : "FAIL");
             }
-            srand(2026);
-            const int fv = mat_verify_freivalds(A, B, C, 5, 1e-9);
-            printf("[Verify Freivalds x5] %s\n", fv ? "PASS" : "FAIL");
-            ok = ok && fv;
-            if (!ok) exit_code = 2;
+            mat_free(c);
         }
+        MPI_Bcast(&ok, 1, MPI_INT, 0, MPI_COMM_WORLD);
     }
 
-    mat_free(A);
-    mat_free(B);
-    mat_free(C);
-    mat_free(A_local);
-    mat_free(C_local);
-
+    mat_free(a);
+    mat_free(b);
     MPI_Finalize();
-    return exit_code;
+    return ok ? EXIT_SUCCESS : EXIT_FAILURE;
 }

@@ -1,25 +1,18 @@
-CXX      = g++
-MPICXX   = mpic++
-CXXFLAGS = -O3 -march=native -std=c++17 -Wall -Wextra
+CXX      ?= g++
+MPICXX   ?= mpicxx
+CXXFLAGS  = -O3 -std=c++17
+UTILS     = ../utils/matrix.h ../utils/file.h ../utils/timer.h
 
-HEADERS = binary_io.h verify.h ../utils/matrix.h ../utils/timer.h
+all: manual_openmp manual_mpi manual_hybrid
 
-.PHONY: all omp mpi hybrid clean
+manual_openmp: openMP.cpp $(UTILS)
+	$(CXX) $(CXXFLAGS) -fopenmp openMP.cpp -o $@
 
-all: omp mpi hybrid
+manual_mpi: MPI.cpp $(UTILS)
+	$(MPICXX) $(CXXFLAGS) MPI.cpp -o $@
 
-omp: matmul_omp
-mpi: matmul_mpi
-hybrid: matmul_hybrid
-
-matmul_omp: openMP.cpp $(HEADERS)
-	$(CXX) $(CXXFLAGS) -fopenmp $< -o $@
-
-matmul_mpi: MPI.cpp $(HEADERS)
-	$(MPICXX) $(CXXFLAGS) -DUSE_MPI $< -o $@
-
-matmul_hybrid: Hybrid.cpp $(HEADERS)
-	$(MPICXX) $(CXXFLAGS) -DUSE_MPI -fopenmp $< -o $@
+manual_hybrid: Hybrid.cpp $(UTILS)
+	$(MPICXX) $(CXXFLAGS) -fopenmp Hybrid.cpp -o $@
 
 clean:
-	rm -f matmul_omp matmul_mpi matmul_hybrid *.bin
+	rm -f manual_openmp manual_mpi manual_hybrid
