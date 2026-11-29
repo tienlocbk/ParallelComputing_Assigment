@@ -1,0 +1,32 @@
+==========================================================
+Job ID: 10331 | Start: Sun Nov 29 09:07:57 AM +07 2026
+Matrix Size: N=10000 | Ranks: 16 (2 nodes x 8 ranks)
+Nodes allocated:
+node4
+node19
+==========================================================
+--- 16 RANKS (5 TRIALS) ---
+ALGO=MANUAL MODE=MPI N=10000 ranks=16 trial=1
+N=10000 ranks=16 multiplication_seconds=131.068508
+ALGO=STRASSEN MODE=MPI N=10000 ranks=16 cutoff=64 trial=1
+N=10000 ranks=16 cutoff=64 multiplication_seconds=129.994903
+ALGO=MANUAL MODE=MPI N=10000 ranks=16 trial=2
+N=10000 ranks=16 multiplication_seconds=131.237116
+ALGO=STRASSEN MODE=MPI N=10000 ranks=16 cutoff=64 trial=2
+N=10000 ranks=16 cutoff=64 multiplication_seconds=129.769474
+ALGO=MANUAL MODE=MPI N=10000 ranks=16 trial=3
+N=10000 ranks=16 multiplication_seconds=130.901238
+ALGO=STRASSEN MODE=MPI N=10000 ranks=16 cutoff=64 trial=3
+N=10000 ranks=16 cutoff=64 multiplication_seconds=127.866001
+ALGO=MANUAL MODE=MPI N=10000 ranks=16 trial=4
+N=10000 ranks=16 multiplication_seconds=131.042945
+ALGO=STRASSEN MODE=MPI N=10000 ranks=16 cutoff=64 trial=4
+N=10000 ranks=16 cutoff=64 multiplication_seconds=128.179518
+ALGO=MANUAL MODE=MPI N=10000 ranks=16 trial=5
+N=10000 ranks=16 multiplication_seconds=130.966184
+ALGO=STRASSEN MODE=MPI N=10000 ranks=16 cutoff=64 trial=5
+N=10000 ranks=16 cutoff=64 multiplication_seconds=128.070387
+==========================================================
+Total Whole Time: 1573 seconds (26 min 13 sec)
+End: Sun Nov 29 09:34:09 AM +07 2026
+==========================================================
