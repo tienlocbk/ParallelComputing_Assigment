@@ -1,0 +1,37 @@
+==========================================================
+Job ID: 10274 | Node: node1.supernodexp.hpc | Start: Sun Nov 29 06:21:38 AM +07 2026
+Matrix Size: N=1024 | Max Threads: 16
+==========================================================
+--- 1 THREAD (1 TRIAL) ---
+ALGO=MANUAL MODE=OMP N=1024 threads=1 trial=1
+threads=1
+N=1024 multiplication_seconds=0.566457
+ALGO=STRASSEN MODE=OMP N=1024 threads=1 cutoff=64 trial=1
+N=1024 cutoff=64 multiplication_seconds=0.349825
+--- 16 THREADS (5 TRIALS) ---
+ALGO=MANUAL MODE=OMP N=1024 threads=16 trial=1
+threads=16
+N=1024 multiplication_seconds=0.085323
+ALGO=STRASSEN MODE=OMP N=1024 threads=16 cutoff=64 trial=1
+N=1024 cutoff=64 multiplication_seconds=0.148249
+ALGO=MANUAL MODE=OMP N=1024 threads=16 trial=2
+threads=16
+N=1024 multiplication_seconds=0.082039
+ALGO=STRASSEN MODE=OMP N=1024 threads=16 cutoff=64 trial=2
+N=1024 cutoff=64 multiplication_seconds=0.142504
+ALGO=MANUAL MODE=OMP N=1024 threads=16 trial=3
+threads=16
+N=1024 multiplication_seconds=0.093429
+ALGO=STRASSEN MODE=OMP N=1024 threads=16 cutoff=64 trial=3
+N=1024 cutoff=64 multiplication_seconds=0.151363
+ALGO=MANUAL MODE=OMP N=1024 threads=16 trial=4
+threads=16
+N=1024 multiplication_seconds=0.095326
+ALGO=STRASSEN MODE=OMP N=1024 threads=16 cutoff=64 trial=4
+N=1024 cutoff=64 multiplication_seconds=0.149139
+ALGO=MANUAL MODE=OMP N=1024 threads=16 trial=5
+threads=16
+N=1024 multiplication_seconds=0.091115
+ALGO=STRASSEN MODE=OMP N=1024 threads=16 cutoff=64 trial=5
+N=1024 cutoff=64 multiplication_seconds=0.153513
+End: Sun Nov 29 06:21:44 AM +07 2026

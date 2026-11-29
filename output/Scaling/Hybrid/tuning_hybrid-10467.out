@@ -1,0 +1,38 @@
+==========================================================
+Hybrid Topology Tuning: N=2048 | 16 Cores (2 nodes x 8 cores)
+Configs: (2R x 8T), (4R x 4T), (8R x 2T) | Cutoff: 128
+Nodes allocated:
+node1
+node21
+--- CPU Topology on node1.supernodexp.hpc ---
+Model name:                              Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz
+Core(s) per socket:                      12
+Socket(s):                               2
+NUMA node(s):                            2
+==========================================================
+--- CONFIG: 2 Ranks (1/node) x 8 Threads (Total: 16 cores) ---
+MANUAL 2Rx8T trial=1 sec=0.826776
+STRASSEN 2Rx8T trial=1 sec=0.926335
+MANUAL 2Rx8T trial=2 sec=0.804119
+STRASSEN 2Rx8T trial=2 sec=0.923847
+MANUAL 2Rx8T trial=3 sec=0.885730
+STRASSEN 2Rx8T trial=3 sec=0.982954
+--- CONFIG: 4 Ranks (2/node) x 4 Threads (Total: 16 cores) ---
+MANUAL 4Rx4T trial=1 sec=0.793942
+STRASSEN 4Rx4T trial=1 sec=0.693562
+MANUAL 4Rx4T trial=2 sec=0.887236
+STRASSEN 4Rx4T trial=2 sec=0.716940
+MANUAL 4Rx4T trial=3 sec=0.732150
+STRASSEN 4Rx4T trial=3 sec=0.605674
+--- CONFIG: 8 Ranks (4/node) x 2 Threads (Total: 16 cores) ---
+MANUAL 8Rx2T trial=1 sec=0.760712
+STRASSEN 8Rx2T trial=1 sec=0.557506
+MANUAL 8Rx2T trial=2 sec=0.772796
+STRASSEN 8Rx2T trial=2 sec=0.557751
+MANUAL 8Rx2T trial=3 sec=0.775328
+STRASSEN 8Rx2T trial=3 sec=0.564772
+==========================================================
+Total Job Wall Time: 119s | CSV saved:
+  /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/tuning_hybrid_N2048_10467.csv
+End: Sun Nov 29 03:42:50 PM +07 2026
+==========================================================

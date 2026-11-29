@@ -1,0 +1,50 @@
+==========================================================
+Job ID: 10451 | Nodes: node1-node15 | Start: Sun Nov 29 02:56:54 PM +07 2026
+Mode: hybrid | Layout: 4 ranks x 4 threads | Cutoff: 64
+CSV: /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/whole_hybrid_10451_node1-node15.csv
+==========================================================
+================ N=10000 (cutoff=64) ================
+ALGO=MANUAL MODE=hybrid N=10000 ranks=4 threads=4 cutoff=NA trial=1
+threads_per_rank=4
+N=10000 ranks=4 multiplication_seconds=79.333486
+  => WHOLE=107.547645s | COMPUTE=79.333486s | IO+OVERHEAD=28.214159s (26.23%)
+ALGO=STRASSEN MODE=hybrid N=10000 ranks=4 threads=4 cutoff=64 trial=1
+threads_per_rank=4
+N=10000 ranks=4 cutoff=64 multiplication_seconds=88.162894
+  => WHOLE=116.744875s | COMPUTE=88.162894s | IO+OVERHEAD=28.581981s (24.48%)
+ALGO=MANUAL MODE=hybrid N=10000 ranks=4 threads=4 cutoff=NA trial=2
+threads_per_rank=4
+N=10000 ranks=4 multiplication_seconds=80.668917
+  => WHOLE=108.655975s | COMPUTE=80.668917s | IO+OVERHEAD=27.987058s (25.76%)
+ALGO=STRASSEN MODE=hybrid N=10000 ranks=4 threads=4 cutoff=64 trial=2
+threads_per_rank=4
+N=10000 ranks=4 cutoff=64 multiplication_seconds=87.201693
+  => WHOLE=116.128170s | COMPUTE=87.201693s | IO+OVERHEAD=28.926477s (24.91%)
+ALGO=MANUAL MODE=hybrid N=10000 ranks=4 threads=4 cutoff=NA trial=3
+threads_per_rank=4
+N=10000 ranks=4 multiplication_seconds=81.132779
+  => WHOLE=109.096415s | COMPUTE=81.132779s | IO+OVERHEAD=27.963636s (25.63%)
+ALGO=STRASSEN MODE=hybrid N=10000 ranks=4 threads=4 cutoff=64 trial=3
+threads_per_rank=4
+N=10000 ranks=4 cutoff=64 multiplication_seconds=91.422138
+  => WHOLE=120.194769s | COMPUTE=91.422138s | IO+OVERHEAD=28.772631s (23.94%)
+ALGO=MANUAL MODE=hybrid N=10000 ranks=4 threads=4 cutoff=NA trial=4
+threads_per_rank=4
+N=10000 ranks=4 multiplication_seconds=79.544975
+  => WHOLE=107.539826s | COMPUTE=79.544975s | IO+OVERHEAD=27.994851s (26.03%)
+ALGO=STRASSEN MODE=hybrid N=10000 ranks=4 threads=4 cutoff=64 trial=4
+threads_per_rank=4
+N=10000 ranks=4 cutoff=64 multiplication_seconds=87.437006
+  => WHOLE=116.130606s | COMPUTE=87.437006s | IO+OVERHEAD=28.693600s (24.71%)
+ALGO=MANUAL MODE=hybrid N=10000 ranks=4 threads=4 cutoff=NA trial=5
+threads_per_rank=4
+N=10000 ranks=4 multiplication_seconds=80.149612
+  => WHOLE=108.307787s | COMPUTE=80.149612s | IO+OVERHEAD=28.158175s (26.00%)
+ALGO=STRASSEN MODE=hybrid N=10000 ranks=4 threads=4 cutoff=64 trial=5
+threads_per_rank=4
+N=10000 ranks=4 cutoff=64 multiplication_seconds=81.993845
+  => WHOLE=110.313909s | COMPUTE=81.993845s | IO+OVERHEAD=28.320064s (25.67%)
+==========================================================
+Total Job Wall Time: 1122s | CSV saved: /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/whole_hybrid_10451_node1-node15.csv
+End: Sun Nov 29 03:15:35 PM +07 2026
+==========================================================#!/bin/bash

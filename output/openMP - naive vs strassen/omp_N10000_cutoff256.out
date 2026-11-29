@@ -1,0 +1,34 @@
+==========================================================
+Job ID: 10391 | Start: Sun Nov 29 11:29:29 AM +07 2026
+Matrix Size: N=10000 | Cutoff: 256 | Threads: 16
+Node allocated: node1
+==========================================================
+ALGO=MANUAL MODE=OMP N=10000 threads=16 trial=1
+threads=16
+N=10000 multiplication_seconds=88.376674
+ALGO=STRASSEN MODE=OMP N=10000 threads=16 cutoff=256 trial=1
+N=10000 cutoff=256 multiplication_seconds=85.854697
+ALGO=MANUAL MODE=OMP N=10000 threads=16 trial=2
+threads=16
+N=10000 multiplication_seconds=101.632848
+ALGO=STRASSEN MODE=OMP N=10000 threads=16 cutoff=256 trial=2
+N=10000 cutoff=256 multiplication_seconds=86.825329
+ALGO=MANUAL MODE=OMP N=10000 threads=16 trial=3
+threads=16
+N=10000 multiplication_seconds=96.936285
+ALGO=STRASSEN MODE=OMP N=10000 threads=16 cutoff=256 trial=3
+N=10000 cutoff=256 multiplication_seconds=86.754368
+ALGO=MANUAL MODE=OMP N=10000 threads=16 trial=4
+threads=16
+N=10000 multiplication_seconds=100.745555
+ALGO=STRASSEN MODE=OMP N=10000 threads=16 cutoff=256 trial=4
+N=10000 cutoff=256 multiplication_seconds=86.707787
+ALGO=MANUAL MODE=OMP N=10000 threads=16 trial=5
+threads=16
+N=10000 multiplication_seconds=98.609483
+ALGO=STRASSEN MODE=OMP N=10000 threads=16 cutoff=256 trial=5
+N=10000 cutoff=256 multiplication_seconds=86.369802
+==========================================================
+Total Whole Time: 1181 seconds (19 min 41 sec)
+End: Sun Nov 29 11:49:10 AM +07 2026
+==========================================================

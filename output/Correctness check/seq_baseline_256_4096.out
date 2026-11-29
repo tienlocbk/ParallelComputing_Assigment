@@ -1,0 +1,50 @@
+==========================================================
+Sequential Baseline (1 Core) | Job ID: 10474
+Node: node1 | Start: Sun Nov 29 03:59:52 PM +07 2026
+Sizes: 256 512 1024 2048 4096 | Trials: 3 | Cutoff: 64
+CSV Output: /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/seq_baseline_10474_node1.csv
+--- CPU Info ---
+Model name:                              Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz
+L2 cache:                                6 MiB (24 instances)
+L3 cache:                                60 MiB (2 instances)
+==========================================================
+================ N=256 (cutoff=64) ================
+SEQ | ALGO=MANUAL | N=256 | cutoff=NA | trial=1 => WHOLE=0.049991s | COMPUTE=0.013225s | IO=0.036766s (73.55%) | 2.537 GFLOP/s
+SEQ | ALGO=STRASSEN | N=256 | cutoff=64 | trial=1 => WHOLE=0.049636s | COMPUTE=0.013390s | IO=0.036246s (73.02%) | 2.506 GFLOP/s
+SEQ | ALGO=MANUAL | N=256 | cutoff=NA | trial=2 => WHOLE=0.053606s | COMPUTE=0.013670s | IO=0.039936s (74.50%) | 2.455 GFLOP/s
+SEQ | ALGO=STRASSEN | N=256 | cutoff=64 | trial=2 => WHOLE=0.048724s | COMPUTE=0.012216s | IO=0.036508s (74.93%) | 2.747 GFLOP/s
+SEQ | ALGO=MANUAL | N=256 | cutoff=NA | trial=3 => WHOLE=0.049569s | COMPUTE=0.013377s | IO=0.036192s (73.01%) | 2.508 GFLOP/s
+SEQ | ALGO=STRASSEN | N=256 | cutoff=64 | trial=3 => WHOLE=0.051259s | COMPUTE=0.012503s | IO=0.038756s (75.61%) | 2.684 GFLOP/s
+================ N=512 (cutoff=64) ================
+SEQ | ALGO=MANUAL | N=512 | cutoff=NA | trial=1 => WHOLE=0.232009s | COMPUTE=0.102330s | IO=0.129679s (55.89%) | 2.623 GFLOP/s
+SEQ | ALGO=STRASSEN | N=512 | cutoff=64 | trial=1 => WHOLE=0.150357s | COMPUTE=0.061999s | IO=0.088358s (58.77%) | 4.330 GFLOP/s
+SEQ | ALGO=MANUAL | N=512 | cutoff=NA | trial=2 => WHOLE=0.156535s | COMPUTE=0.069605s | IO=0.086930s (55.53%) | 3.857 GFLOP/s
+SEQ | ALGO=STRASSEN | N=512 | cutoff=64 | trial=2 => WHOLE=0.145991s | COMPUTE=0.058918s | IO=0.087073s (59.64%) | 4.556 GFLOP/s
+SEQ | ALGO=MANUAL | N=512 | cutoff=NA | trial=3 => WHOLE=0.153676s | COMPUTE=0.069311s | IO=0.084365s (54.90%) | 3.873 GFLOP/s
+SEQ | ALGO=STRASSEN | N=512 | cutoff=64 | trial=3 => WHOLE=0.158980s | COMPUTE=0.061002s | IO=0.097978s (61.63%) | 4.400 GFLOP/s
+================ N=1024 (cutoff=64) ================
+SEQ | ALGO=MANUAL | N=1024 | cutoff=NA | trial=1 => WHOLE=0.803414s | COMPUTE=0.488878s | IO=0.314536s (39.15%) | 4.393 GFLOP/s
+SEQ | ALGO=STRASSEN | N=1024 | cutoff=64 | trial=1 => WHOLE=0.655477s | COMPUTE=0.368782s | IO=0.286695s (43.74%) | 5.823 GFLOP/s
+SEQ | ALGO=MANUAL | N=1024 | cutoff=NA | trial=2 => WHOLE=0.805523s | COMPUTE=0.494176s | IO=0.311347s (38.65%) | 4.346 GFLOP/s
+SEQ | ALGO=STRASSEN | N=1024 | cutoff=64 | trial=2 => WHOLE=0.706034s | COMPUTE=0.404340s | IO=0.301694s (42.73%) | 5.311 GFLOP/s
+SEQ | ALGO=MANUAL | N=1024 | cutoff=NA | trial=3 => WHOLE=0.784425s | COMPUTE=0.493917s | IO=0.290508s (37.03%) | 4.348 GFLOP/s
+SEQ | ALGO=STRASSEN | N=1024 | cutoff=64 | trial=3 => WHOLE=0.668155s | COMPUTE=0.378013s | IO=0.290142s (43.42%) | 5.681 GFLOP/s
+================ N=2048 (cutoff=64) ================
+SEQ | ALGO=MANUAL | N=2048 | cutoff=NA | trial=1 => WHOLE=10.212577s | COMPUTE=9.070177s | IO=1.142400s (11.19%) | 1.894 GFLOP/s
+SEQ | ALGO=STRASSEN | N=2048 | cutoff=64 | trial=1 => WHOLE=3.827347s | COMPUTE=2.699798s | IO=1.127549s (29.46%) | 6.363 GFLOP/s
+SEQ | ALGO=MANUAL | N=2048 | cutoff=NA | trial=2 => WHOLE=10.246711s | COMPUTE=9.114763s | IO=1.131948s (11.05%) | 1.885 GFLOP/s
+SEQ | ALGO=STRASSEN | N=2048 | cutoff=64 | trial=2 => WHOLE=3.686620s | COMPUTE=2.586948s | IO=1.099672s (29.83%) | 6.641 GFLOP/s
+SEQ | ALGO=MANUAL | N=2048 | cutoff=NA | trial=3 => WHOLE=10.323419s | COMPUTE=9.171034s | IO=1.152385s (11.16%) | 1.873 GFLOP/s
+SEQ | ALGO=STRASSEN | N=2048 | cutoff=64 | trial=3 => WHOLE=3.704864s | COMPUTE=2.613920s | IO=1.090944s (29.45%) | 6.572 GFLOP/s
+================ N=4096 (cutoff=64) ================
+SEQ | ALGO=MANUAL | N=4096 | cutoff=NA | trial=1 => WHOLE=81.987721s | COMPUTE=77.599096s | IO=4.388625s (5.35%) | 1.771 GFLOP/s
+SEQ | ALGO=STRASSEN | N=4096 | cutoff=64 | trial=1 => WHOLE=22.795526s | COMPUTE=18.413396s | IO=4.382130s (19.22%) | 7.464 GFLOP/s
+SEQ | ALGO=MANUAL | N=4096 | cutoff=NA | trial=2 => WHOLE=82.131760s | COMPUTE=77.739597s | IO=4.392163s (5.35%) | 1.768 GFLOP/s
+SEQ | ALGO=STRASSEN | N=4096 | cutoff=64 | trial=2 => WHOLE=22.661653s | COMPUTE=18.321201s | IO=4.340452s (19.15%) | 7.502 GFLOP/s
+SEQ | ALGO=MANUAL | N=4096 | cutoff=NA | trial=3 => WHOLE=81.963178s | COMPUTE=77.611870s | IO=4.351308s (5.31%) | 1.771 GFLOP/s
+SEQ | ALGO=STRASSEN | N=4096 | cutoff=64 | trial=3 => WHOLE=22.739157s | COMPUTE=18.382511s | IO=4.356646s (19.16%) | 7.477 GFLOP/s
+==========================================================
+Total Job Wall Time: 363s (6m 3s)
+CSV saved: /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/seq_baseline_10474_node1.csv
+End: Sun Nov 29 04:05:54 PM +07 2026
+==========================================================

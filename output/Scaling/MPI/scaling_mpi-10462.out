@@ -1,0 +1,43 @@
+==========================================================
+Pure MPI Strong Scaling: N=2048
+Ranks sweep: 1, 2, 4, 8, 16 | Cutoff: 128
+Nodes allocated:
+node1
+node21
+==========================================================
+--- TESTING WITH RANKS=1 ---
+MANUAL P=1 trial=1 sec=9.949088
+STRASSEN P=1 trial=1 sec=3.370779
+MANUAL P=1 trial=2 sec=10.013768
+STRASSEN P=1 trial=2 sec=3.177903
+MANUAL P=1 trial=3 sec=8.179584
+STRASSEN P=1 trial=3 sec=2.620286
+--- TESTING WITH RANKS=2 ---
+MANUAL P=2 trial=1 sec=3.813976
+STRASSEN P=2 trial=1 sec=1.865130
+MANUAL P=2 trial=2 sec=5.483167
+STRASSEN P=2 trial=2 sec=1.925547
+MANUAL P=2 trial=3 sec=5.383555
+STRASSEN P=2 trial=3 sec=1.950168
+--- TESTING WITH RANKS=4 ---
+MANUAL P=4 trial=1 sec=3.703567
+STRASSEN P=4 trial=1 sec=1.264951
+MANUAL P=4 trial=2 sec=3.682497
+STRASSEN P=4 trial=2 sec=1.185710
+MANUAL P=4 trial=3 sec=3.702626
+STRASSEN P=4 trial=3 sec=1.173420
+--- TESTING WITH RANKS=8 ---
+MANUAL P=8 trial=1 sec=2.053956
+STRASSEN P=8 trial=1 sec=0.733438
+MANUAL P=8 trial=2 sec=2.073334
+STRASSEN P=8 trial=2 sec=0.730939
+MANUAL P=8 trial=3 sec=2.068742
+STRASSEN P=8 trial=3 sec=0.740908
+--- TESTING WITH RANKS=16 ---
+MANUAL P=16 trial=1 sec=1.356297
+STRASSEN P=16 trial=1 sec=0.627213
+MANUAL P=16 trial=2 sec=1.295828
+STRASSEN P=16 trial=2 sec=0.621992
+MANUAL P=16 trial=3 sec=1.288023
+STRASSEN P=16 trial=3 sec=0.755885
+Done! CSV saved to /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/scaling_mpi_N2048_10462.csv

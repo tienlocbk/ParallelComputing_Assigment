@@ -1,0 +1,224 @@
+==========================================================
+Job ID: 10444 | Node: node21 | Start: Sun Nov 29 02:47:22 PM +07 2026
+Sizes: 256 512 1024 2048 4096 | Threads: 16 | Cutoff: 64
+CSV: /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/whole_omp_10444_node21.csv
+==========================================================
+================ N=256 (cutoff=64) ================
+ALGO=MANUAL MODE=OMP N=256 threads=1 cutoff=NA trial=1
+threads=1
+N=256 multiplication_seconds=0.007472
+  => WHOLE=0.033395s | COMPUTE=0.007472s | IO+OVERHEAD=0.025923s (77.63%)
+ALGO=STRASSEN MODE=OMP N=256 threads=1 cutoff=64 trial=1
+N=256 cutoff=64 multiplication_seconds=0.006183
+  => WHOLE=0.029643s | COMPUTE=0.006183s | IO+OVERHEAD=0.023460s (79.14%)
+ALGO=MANUAL MODE=OMP N=256 threads=16 cutoff=NA trial=1
+threads=16
+N=256 multiplication_seconds=0.001901
+  => WHOLE=0.022145s | COMPUTE=0.001901s | IO+OVERHEAD=0.020244s (91.42%)
+ALGO=STRASSEN MODE=OMP N=256 threads=16 cutoff=64 trial=1
+N=256 cutoff=64 multiplication_seconds=0.003421
+  => WHOLE=0.024365s | COMPUTE=0.003421s | IO+OVERHEAD=0.020944s (85.96%)
+ALGO=MANUAL MODE=OMP N=256 threads=16 cutoff=NA trial=2
+threads=16
+N=256 multiplication_seconds=0.001966
+  => WHOLE=0.023059s | COMPUTE=0.001966s | IO+OVERHEAD=0.021093s (91.47%)
+ALGO=STRASSEN MODE=OMP N=256 threads=16 cutoff=64 trial=2
+N=256 cutoff=64 multiplication_seconds=0.003195
+  => WHOLE=0.023918s | COMPUTE=0.003195s | IO+OVERHEAD=0.020723s (86.64%)
+ALGO=MANUAL MODE=OMP N=256 threads=16 cutoff=NA trial=3
+threads=16
+N=256 multiplication_seconds=0.002514
+  => WHOLE=0.023227s | COMPUTE=0.002514s | IO+OVERHEAD=0.020713s (89.18%)
+ALGO=STRASSEN MODE=OMP N=256 threads=16 cutoff=64 trial=3
+N=256 cutoff=64 multiplication_seconds=0.003369
+  => WHOLE=0.024258s | COMPUTE=0.003369s | IO+OVERHEAD=0.020889s (86.11%)
+ALGO=MANUAL MODE=OMP N=256 threads=16 cutoff=NA trial=4
+threads=16
+N=256 multiplication_seconds=0.001856
+  => WHOLE=0.022713s | COMPUTE=0.001856s | IO+OVERHEAD=0.020857s (91.83%)
+ALGO=STRASSEN MODE=OMP N=256 threads=16 cutoff=64 trial=4
+N=256 cutoff=64 multiplication_seconds=0.003410
+  => WHOLE=0.024052s | COMPUTE=0.003410s | IO+OVERHEAD=0.020642s (85.82%)
+ALGO=MANUAL MODE=OMP N=256 threads=16 cutoff=NA trial=5
+threads=16
+N=256 multiplication_seconds=0.001889
+  => WHOLE=0.021980s | COMPUTE=0.001889s | IO+OVERHEAD=0.020091s (91.41%)
+ALGO=STRASSEN MODE=OMP N=256 threads=16 cutoff=64 trial=5
+N=256 cutoff=64 multiplication_seconds=0.003397
+  => WHOLE=0.023577s | COMPUTE=0.003397s | IO+OVERHEAD=0.020180s (85.59%)
+================ N=512 (cutoff=64) ================
+ALGO=MANUAL MODE=OMP N=512 threads=1 cutoff=NA trial=1
+threads=1
+N=512 multiplication_seconds=0.056045
+  => WHOLE=0.133366s | COMPUTE=0.056045s | IO+OVERHEAD=0.077321s (57.98%)
+ALGO=STRASSEN MODE=OMP N=512 threads=1 cutoff=64 trial=1
+N=512 cutoff=64 multiplication_seconds=0.042002
+  => WHOLE=0.108851s | COMPUTE=0.042002s | IO+OVERHEAD=0.066849s (61.41%)
+ALGO=MANUAL MODE=OMP N=512 threads=16 cutoff=NA trial=1
+threads=16
+N=512 multiplication_seconds=0.007237
+  => WHOLE=0.073178s | COMPUTE=0.007237s | IO+OVERHEAD=0.065941s (90.11%)
+ALGO=STRASSEN MODE=OMP N=512 threads=16 cutoff=64 trial=1
+N=512 cutoff=64 multiplication_seconds=0.010647
+  => WHOLE=0.078252s | COMPUTE=0.010647s | IO+OVERHEAD=0.067605s (86.39%)
+ALGO=MANUAL MODE=OMP N=512 threads=16 cutoff=NA trial=2
+threads=16
+N=512 multiplication_seconds=0.008339
+  => WHOLE=0.078046s | COMPUTE=0.008339s | IO+OVERHEAD=0.069707s (89.32%)
+ALGO=STRASSEN MODE=OMP N=512 threads=16 cutoff=64 trial=2
+N=512 cutoff=64 multiplication_seconds=0.010583
+  => WHOLE=0.078520s | COMPUTE=0.010583s | IO+OVERHEAD=0.067937s (86.52%)
+ALGO=MANUAL MODE=OMP N=512 threads=16 cutoff=NA trial=3
+threads=16
+N=512 multiplication_seconds=0.013930
+  => WHOLE=0.084147s | COMPUTE=0.013930s | IO+OVERHEAD=0.070217s (83.45%)
+ALGO=STRASSEN MODE=OMP N=512 threads=16 cutoff=64 trial=3
+N=512 cutoff=64 multiplication_seconds=0.010497
+  => WHOLE=0.080518s | COMPUTE=0.010497s | IO+OVERHEAD=0.070021s (86.96%)
+ALGO=MANUAL MODE=OMP N=512 threads=16 cutoff=NA trial=4
+threads=16
+N=512 multiplication_seconds=0.008581
+  => WHOLE=0.080005s | COMPUTE=0.008581s | IO+OVERHEAD=0.071424s (89.27%)
+ALGO=STRASSEN MODE=OMP N=512 threads=16 cutoff=64 trial=4
+N=512 cutoff=64 multiplication_seconds=0.010354
+  => WHOLE=0.080467s | COMPUTE=0.010354s | IO+OVERHEAD=0.070113s (87.13%)
+ALGO=MANUAL MODE=OMP N=512 threads=16 cutoff=NA trial=5
+threads=16
+N=512 multiplication_seconds=0.006249
+  => WHOLE=0.079141s | COMPUTE=0.006249s | IO+OVERHEAD=0.072892s (92.10%)
+ALGO=STRASSEN MODE=OMP N=512 threads=16 cutoff=64 trial=5
+N=512 cutoff=64 multiplication_seconds=0.011072
+  => WHOLE=0.080147s | COMPUTE=0.011072s | IO+OVERHEAD=0.069075s (86.19%)
+================ N=1024 (cutoff=64) ================
+ALGO=MANUAL MODE=OMP N=1024 threads=1 cutoff=NA trial=1
+threads=1
+N=1024 multiplication_seconds=0.426732
+  => WHOLE=0.707890s | COMPUTE=0.426732s | IO+OVERHEAD=0.281158s (39.72%)
+ALGO=STRASSEN MODE=OMP N=1024 threads=1 cutoff=64 trial=1
+N=1024 cutoff=64 multiplication_seconds=0.296484
+  => WHOLE=0.545599s | COMPUTE=0.296484s | IO+OVERHEAD=0.249115s (45.66%)
+ALGO=MANUAL MODE=OMP N=1024 threads=16 cutoff=NA trial=1
+threads=16
+N=1024 multiplication_seconds=0.050601
+  => WHOLE=0.307417s | COMPUTE=0.050601s | IO+OVERHEAD=0.256816s (83.54%)
+ALGO=STRASSEN MODE=OMP N=1024 threads=16 cutoff=64 trial=1
+N=1024 cutoff=64 multiplication_seconds=0.045873
+  => WHOLE=0.308690s | COMPUTE=0.045873s | IO+OVERHEAD=0.262817s (85.14%)
+ALGO=MANUAL MODE=OMP N=1024 threads=16 cutoff=NA trial=2
+threads=16
+N=1024 multiplication_seconds=0.039903
+  => WHOLE=0.288903s | COMPUTE=0.039903s | IO+OVERHEAD=0.249000s (86.19%)
+ALGO=STRASSEN MODE=OMP N=1024 threads=16 cutoff=64 trial=2
+N=1024 cutoff=64 multiplication_seconds=0.045412
+  => WHOLE=0.303710s | COMPUTE=0.045412s | IO+OVERHEAD=0.258298s (85.05%)
+ALGO=MANUAL MODE=OMP N=1024 threads=16 cutoff=NA trial=3
+threads=16
+N=1024 multiplication_seconds=0.039890
+  => WHOLE=0.294089s | COMPUTE=0.039890s | IO+OVERHEAD=0.254199s (86.44%)
+ALGO=STRASSEN MODE=OMP N=1024 threads=16 cutoff=64 trial=3
+N=1024 cutoff=64 multiplication_seconds=0.046242
+  => WHOLE=0.303071s | COMPUTE=0.046242s | IO+OVERHEAD=0.256829s (84.74%)
+ALGO=MANUAL MODE=OMP N=1024 threads=16 cutoff=NA trial=4
+threads=16
+N=1024 multiplication_seconds=0.039965
+  => WHOLE=0.286529s | COMPUTE=0.039965s | IO+OVERHEAD=0.246564s (86.05%)
+ALGO=STRASSEN MODE=OMP N=1024 threads=16 cutoff=64 trial=4
+N=1024 cutoff=64 multiplication_seconds=0.044825
+  => WHOLE=0.294171s | COMPUTE=0.044825s | IO+OVERHEAD=0.249346s (84.76%)
+ALGO=MANUAL MODE=OMP N=1024 threads=16 cutoff=NA trial=5
+threads=16
+N=1024 multiplication_seconds=0.039241
+  => WHOLE=0.287095s | COMPUTE=0.039241s | IO+OVERHEAD=0.247854s (86.33%)
+ALGO=STRASSEN MODE=OMP N=1024 threads=16 cutoff=64 trial=5
+N=1024 cutoff=64 multiplication_seconds=0.047234
+  => WHOLE=0.299753s | COMPUTE=0.047234s | IO+OVERHEAD=0.252519s (84.24%)
+================ N=2048 (cutoff=64) ================
+ALGO=MANUAL MODE=OMP N=2048 threads=1 cutoff=NA trial=1
+threads=1
+N=2048 multiplication_seconds=6.597057
+  => WHOLE=7.714630s | COMPUTE=6.597057s | IO+OVERHEAD=1.117573s (14.49%)
+ALGO=STRASSEN MODE=OMP N=2048 threads=1 cutoff=64 trial=1
+N=2048 cutoff=64 multiplication_seconds=2.124440
+  => WHOLE=3.112367s | COMPUTE=2.124440s | IO+OVERHEAD=0.987927s (31.74%)
+ALGO=MANUAL MODE=OMP N=2048 threads=16 cutoff=NA trial=1
+threads=16
+N=2048 multiplication_seconds=0.581247
+  => WHOLE=1.583878s | COMPUTE=0.581247s | IO+OVERHEAD=1.002631s (63.30%)
+ALGO=STRASSEN MODE=OMP N=2048 threads=16 cutoff=64 trial=1
+N=2048 cutoff=64 multiplication_seconds=0.278108
+  => WHOLE=1.266689s | COMPUTE=0.278108s | IO+OVERHEAD=0.988581s (78.04%)
+ALGO=MANUAL MODE=OMP N=2048 threads=16 cutoff=NA trial=2
+threads=16
+N=2048 multiplication_seconds=0.597345
+  => WHOLE=1.588730s | COMPUTE=0.597345s | IO+OVERHEAD=0.991385s (62.40%)
+ALGO=STRASSEN MODE=OMP N=2048 threads=16 cutoff=64 trial=2
+N=2048 cutoff=64 multiplication_seconds=0.272854
+  => WHOLE=1.255405s | COMPUTE=0.272854s | IO+OVERHEAD=0.982551s (78.27%)
+ALGO=MANUAL MODE=OMP N=2048 threads=16 cutoff=NA trial=3
+threads=16
+N=2048 multiplication_seconds=0.578857
+  => WHOLE=1.586084s | COMPUTE=0.578857s | IO+OVERHEAD=1.007227s (63.50%)
+ALGO=STRASSEN MODE=OMP N=2048 threads=16 cutoff=64 trial=3
+N=2048 cutoff=64 multiplication_seconds=0.268574
+  => WHOLE=1.278918s | COMPUTE=0.268574s | IO+OVERHEAD=1.010344s (79.00%)
+ALGO=MANUAL MODE=OMP N=2048 threads=16 cutoff=NA trial=4
+threads=16
+N=2048 multiplication_seconds=0.574991
+  => WHOLE=1.539271s | COMPUTE=0.574991s | IO+OVERHEAD=0.964280s (62.65%)
+ALGO=STRASSEN MODE=OMP N=2048 threads=16 cutoff=64 trial=4
+N=2048 cutoff=64 multiplication_seconds=0.270474
+  => WHOLE=1.245254s | COMPUTE=0.270474s | IO+OVERHEAD=0.974780s (78.28%)
+ALGO=MANUAL MODE=OMP N=2048 threads=16 cutoff=NA trial=5
+threads=16
+N=2048 multiplication_seconds=0.580845
+  => WHOLE=1.581125s | COMPUTE=0.580845s | IO+OVERHEAD=1.000280s (63.26%)
+ALGO=STRASSEN MODE=OMP N=2048 threads=16 cutoff=64 trial=5
+N=2048 cutoff=64 multiplication_seconds=0.272106
+  => WHOLE=1.293298s | COMPUTE=0.272106s | IO+OVERHEAD=1.021192s (78.96%)
+================ N=4096 (cutoff=64) ================
+ALGO=MANUAL MODE=OMP N=4096 threads=1 cutoff=NA trial=1
+threads=1
+N=4096 multiplication_seconds=67.869813
+  => WHOLE=72.291212s | COMPUTE=67.869813s | IO+OVERHEAD=4.421399s (6.12%)
+ALGO=STRASSEN MODE=OMP N=4096 threads=1 cutoff=64 trial=1
+N=4096 cutoff=64 multiplication_seconds=15.470676
+  => WHOLE=19.352298s | COMPUTE=15.470676s | IO+OVERHEAD=3.881622s (20.06%)
+ALGO=MANUAL MODE=OMP N=4096 threads=16 cutoff=NA trial=1
+threads=16
+N=4096 multiplication_seconds=7.504853
+  => WHOLE=11.409038s | COMPUTE=7.504853s | IO+OVERHEAD=3.904185s (34.22%)
+ALGO=STRASSEN MODE=OMP N=4096 threads=16 cutoff=64 trial=1
+N=4096 cutoff=64 multiplication_seconds=1.843540
+  => WHOLE=5.701099s | COMPUTE=1.843540s | IO+OVERHEAD=3.857559s (67.66%)
+ALGO=MANUAL MODE=OMP N=4096 threads=16 cutoff=NA trial=2
+threads=16
+N=4096 multiplication_seconds=7.258544
+  => WHOLE=11.124770s | COMPUTE=7.258544s | IO+OVERHEAD=3.866226s (34.75%)
+ALGO=STRASSEN MODE=OMP N=4096 threads=16 cutoff=64 trial=2
+N=4096 cutoff=64 multiplication_seconds=1.844947
+  => WHOLE=5.678768s | COMPUTE=1.844947s | IO+OVERHEAD=3.833821s (67.51%)
+ALGO=MANUAL MODE=OMP N=4096 threads=16 cutoff=NA trial=3
+threads=16
+N=4096 multiplication_seconds=7.544065
+  => WHOLE=11.428090s | COMPUTE=7.544065s | IO+OVERHEAD=3.884025s (33.99%)
+ALGO=STRASSEN MODE=OMP N=4096 threads=16 cutoff=64 trial=3
+N=4096 cutoff=64 multiplication_seconds=1.855712
+  => WHOLE=5.694482s | COMPUTE=1.855712s | IO+OVERHEAD=3.838770s (67.41%)
+ALGO=MANUAL MODE=OMP N=4096 threads=16 cutoff=NA trial=4
+threads=16
+N=4096 multiplication_seconds=7.218336
+  => WHOLE=11.149831s | COMPUTE=7.218336s | IO+OVERHEAD=3.931495s (35.26%)
+ALGO=STRASSEN MODE=OMP N=4096 threads=16 cutoff=64 trial=4
+N=4096 cutoff=64 multiplication_seconds=1.827167
+  => WHOLE=5.683080s | COMPUTE=1.827167s | IO+OVERHEAD=3.855913s (67.85%)
+ALGO=MANUAL MODE=OMP N=4096 threads=16 cutoff=NA trial=5
+threads=16
+N=4096 multiplication_seconds=7.232651
+  => WHOLE=11.123773s | COMPUTE=7.232651s | IO+OVERHEAD=3.891122s (34.98%)
+ALGO=STRASSEN MODE=OMP N=4096 threads=16 cutoff=64 trial=5
+N=4096 cutoff=64 multiplication_seconds=1.869089
+  => WHOLE=5.784007s | COMPUTE=1.869089s | IO+OVERHEAD=3.914918s (67.69%)
+==========================================================
+Total Job Wall Time: 209s | CSV saved: /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/whole_omp_10444_node21.csv
+End: Sun Nov 29 02:50:50 PM +07 2026
+==========================================================

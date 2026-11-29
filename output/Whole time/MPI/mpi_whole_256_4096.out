@@ -1,0 +1,194 @@
+==========================================================
+Job ID: 10452 | Nodes: node1-node21 | Start: Sun Nov 29 03:11:41 PM +07 2026
+Mode: mpi | Layout: 16 ranks x 1 threads | Cutoff: 64
+CSV: /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/whole_mpi_10452_node1-node21.csv
+==========================================================
+================ N=256 (cutoff=64) ================
+ALGO=MANUAL MODE=mpi N=256 ranks=1 threads=1 cutoff=NA trial=1
+N=256 ranks=1 multiplication_seconds=0.020650
+  => WHOLE=4.382276s | COMPUTE=0.020650s | IO+OVERHEAD=4.361626s (99.53%)
+ALGO=STRASSEN MODE=mpi N=256 ranks=1 threads=1 cutoff=64 trial=1
+N=256 ranks=1 cutoff=64 multiplication_seconds=0.014846
+  => WHOLE=2.945962s | COMPUTE=0.014846s | IO+OVERHEAD=2.931116s (99.50%)
+ALGO=MANUAL MODE=mpi N=256 ranks=16 threads=1 cutoff=NA trial=1
+N=256 ranks=16 multiplication_seconds=0.103136
+  => WHOLE=3.594506s | COMPUTE=0.103136s | IO+OVERHEAD=3.491370s (97.13%)
+ALGO=STRASSEN MODE=mpi N=256 ranks=16 threads=1 cutoff=64 trial=1
+N=256 ranks=16 cutoff=64 multiplication_seconds=0.010210
+  => WHOLE=2.837625s | COMPUTE=0.010210s | IO+OVERHEAD=2.827415s (99.64%)
+ALGO=MANUAL MODE=mpi N=256 ranks=16 threads=1 cutoff=NA trial=2
+N=256 ranks=16 multiplication_seconds=0.114251
+  => WHOLE=3.206059s | COMPUTE=0.114251s | IO+OVERHEAD=3.091808s (96.44%)
+ALGO=STRASSEN MODE=mpi N=256 ranks=16 threads=1 cutoff=64 trial=2
+N=256 ranks=16 cutoff=64 multiplication_seconds=0.008960
+  => WHOLE=2.918732s | COMPUTE=0.008960s | IO+OVERHEAD=2.909772s (99.69%)
+ALGO=MANUAL MODE=mpi N=256 ranks=16 threads=1 cutoff=NA trial=3
+N=256 ranks=16 multiplication_seconds=0.103054
+  => WHOLE=3.187643s | COMPUTE=0.103054s | IO+OVERHEAD=3.084589s (96.77%)
+ALGO=STRASSEN MODE=mpi N=256 ranks=16 threads=1 cutoff=64 trial=3
+N=256 ranks=16 cutoff=64 multiplication_seconds=0.008247
+  => WHOLE=2.938576s | COMPUTE=0.008247s | IO+OVERHEAD=2.930329s (99.72%)
+ALGO=MANUAL MODE=mpi N=256 ranks=16 threads=1 cutoff=NA trial=4
+N=256 ranks=16 multiplication_seconds=0.076805
+  => WHOLE=3.144253s | COMPUTE=0.076805s | IO+OVERHEAD=3.067448s (97.56%)
+ALGO=STRASSEN MODE=mpi N=256 ranks=16 threads=1 cutoff=64 trial=4
+N=256 ranks=16 cutoff=64 multiplication_seconds=0.007877
+  => WHOLE=2.940259s | COMPUTE=0.007877s | IO+OVERHEAD=2.932382s (99.73%)
+ALGO=MANUAL MODE=mpi N=256 ranks=16 threads=1 cutoff=NA trial=5
+N=256 ranks=16 multiplication_seconds=0.091660
+  => WHOLE=3.219244s | COMPUTE=0.091660s | IO+OVERHEAD=3.127584s (97.15%)
+ALGO=STRASSEN MODE=mpi N=256 ranks=16 threads=1 cutoff=64 trial=5
+N=256 ranks=16 cutoff=64 multiplication_seconds=0.008914
+  => WHOLE=2.894717s | COMPUTE=0.008914s | IO+OVERHEAD=2.885803s (99.69%)
+================ N=512 (cutoff=64) ================
+ALGO=MANUAL MODE=mpi N=512 ranks=1 threads=1 cutoff=NA trial=1
+N=512 ranks=1 multiplication_seconds=0.177441
+  => WHOLE=3.066506s | COMPUTE=0.177441s | IO+OVERHEAD=2.889065s (94.21%)
+ALGO=STRASSEN MODE=mpi N=512 ranks=1 threads=1 cutoff=64 trial=1
+N=512 ranks=1 cutoff=64 multiplication_seconds=0.056220
+  => WHOLE=2.970308s | COMPUTE=0.056220s | IO+OVERHEAD=2.914088s (98.11%)
+ALGO=MANUAL MODE=mpi N=512 ranks=16 threads=1 cutoff=NA trial=1
+N=512 ranks=16 multiplication_seconds=0.096803
+  => WHOLE=3.275439s | COMPUTE=0.096803s | IO+OVERHEAD=3.178636s (97.04%)
+ALGO=STRASSEN MODE=mpi N=512 ranks=16 threads=1 cutoff=64 trial=1
+N=512 ranks=16 cutoff=64 multiplication_seconds=0.037906
+  => WHOLE=3.058645s | COMPUTE=0.037906s | IO+OVERHEAD=3.020739s (98.76%)
+ALGO=MANUAL MODE=mpi N=512 ranks=16 threads=1 cutoff=NA trial=2
+N=512 ranks=16 multiplication_seconds=0.078687
+  => WHOLE=3.065373s | COMPUTE=0.078687s | IO+OVERHEAD=2.986686s (97.43%)
+ALGO=STRASSEN MODE=mpi N=512 ranks=16 threads=1 cutoff=64 trial=2
+N=512 ranks=16 cutoff=64 multiplication_seconds=0.029082
+  => WHOLE=2.986189s | COMPUTE=0.029082s | IO+OVERHEAD=2.957107s (99.03%)
+ALGO=MANUAL MODE=mpi N=512 ranks=16 threads=1 cutoff=NA trial=3
+N=512 ranks=16 multiplication_seconds=0.090484
+  => WHOLE=3.133852s | COMPUTE=0.090484s | IO+OVERHEAD=3.043368s (97.11%)
+ALGO=STRASSEN MODE=mpi N=512 ranks=16 threads=1 cutoff=64 trial=3
+N=512 ranks=16 cutoff=64 multiplication_seconds=0.031460
+  => WHOLE=2.940906s | COMPUTE=0.031460s | IO+OVERHEAD=2.909446s (98.93%)
+ALGO=MANUAL MODE=mpi N=512 ranks=16 threads=1 cutoff=NA trial=4
+N=512 ranks=16 multiplication_seconds=0.095131
+  => WHOLE=3.175291s | COMPUTE=0.095131s | IO+OVERHEAD=3.080160s (97.00%)
+ALGO=STRASSEN MODE=mpi N=512 ranks=16 threads=1 cutoff=64 trial=4
+N=512 ranks=16 cutoff=64 multiplication_seconds=0.037740
+  => WHOLE=2.957878s | COMPUTE=0.037740s | IO+OVERHEAD=2.920138s (98.72%)
+ALGO=MANUAL MODE=mpi N=512 ranks=16 threads=1 cutoff=NA trial=5
+N=512 ranks=16 multiplication_seconds=0.082030
+  => WHOLE=3.106140s | COMPUTE=0.082030s | IO+OVERHEAD=3.024110s (97.36%)
+ALGO=STRASSEN MODE=mpi N=512 ranks=16 threads=1 cutoff=64 trial=5
+N=512 ranks=16 cutoff=64 multiplication_seconds=0.032372
+  => WHOLE=3.015466s | COMPUTE=0.032372s | IO+OVERHEAD=2.983094s (98.93%)
+================ N=1024 (cutoff=64) ================
+ALGO=MANUAL MODE=mpi N=1024 ranks=1 threads=1 cutoff=NA trial=1
+N=1024 ranks=1 multiplication_seconds=0.674190
+  => WHOLE=4.058796s | COMPUTE=0.674190s | IO+OVERHEAD=3.384606s (83.39%)
+ALGO=STRASSEN MODE=mpi N=1024 ranks=1 threads=1 cutoff=64 trial=1
+N=1024 ranks=1 cutoff=64 multiplication_seconds=0.437650
+  => WHOLE=2.309667s | COMPUTE=0.437650s | IO+OVERHEAD=1.872017s (81.05%)
+ALGO=MANUAL MODE=mpi N=1024 ranks=16 threads=1 cutoff=NA trial=1
+N=1024 ranks=16 multiplication_seconds=0.296352
+  => WHOLE=5.232786s | COMPUTE=0.296352s | IO+OVERHEAD=4.936434s (94.34%)
+ALGO=STRASSEN MODE=mpi N=1024 ranks=16 threads=1 cutoff=64 trial=1
+N=1024 ranks=16 cutoff=64 multiplication_seconds=0.176250
+  => WHOLE=2.968429s | COMPUTE=0.176250s | IO+OVERHEAD=2.792179s (94.06%)
+ALGO=MANUAL MODE=mpi N=1024 ranks=16 threads=1 cutoff=NA trial=2
+N=1024 ranks=16 multiplication_seconds=0.318232
+  => WHOLE=5.270099s | COMPUTE=0.318232s | IO+OVERHEAD=4.951867s (93.96%)
+ALGO=STRASSEN MODE=mpi N=1024 ranks=16 threads=1 cutoff=64 trial=2
+N=1024 ranks=16 cutoff=64 multiplication_seconds=0.128435
+  => WHOLE=2.880909s | COMPUTE=0.128435s | IO+OVERHEAD=2.752474s (95.54%)
+ALGO=MANUAL MODE=mpi N=1024 ranks=16 threads=1 cutoff=NA trial=3
+N=1024 ranks=16 multiplication_seconds=0.300052
+  => WHOLE=5.414700s | COMPUTE=0.300052s | IO+OVERHEAD=5.114648s (94.46%)
+ALGO=STRASSEN MODE=mpi N=1024 ranks=16 threads=1 cutoff=64 trial=3
+N=1024 ranks=16 cutoff=64 multiplication_seconds=0.131709
+  => WHOLE=2.704399s | COMPUTE=0.131709s | IO+OVERHEAD=2.572690s (95.13%)
+ALGO=MANUAL MODE=mpi N=1024 ranks=16 threads=1 cutoff=NA trial=4
+N=1024 ranks=16 multiplication_seconds=0.315219
+  => WHOLE=5.377006s | COMPUTE=0.315219s | IO+OVERHEAD=5.061787s (94.14%)
+ALGO=STRASSEN MODE=mpi N=1024 ranks=16 threads=1 cutoff=64 trial=4
+N=1024 ranks=16 cutoff=64 multiplication_seconds=0.130770
+  => WHOLE=2.785512s | COMPUTE=0.130770s | IO+OVERHEAD=2.654742s (95.31%)
+ALGO=MANUAL MODE=mpi N=1024 ranks=16 threads=1 cutoff=NA trial=5
+N=1024 ranks=16 multiplication_seconds=0.316767
+  => WHOLE=5.206877s | COMPUTE=0.316767s | IO+OVERHEAD=4.890110s (93.92%)
+ALGO=STRASSEN MODE=mpi N=1024 ranks=16 threads=1 cutoff=64 trial=5
+N=1024 ranks=16 cutoff=64 multiplication_seconds=0.125998
+  => WHOLE=2.907965s | COMPUTE=0.125998s | IO+OVERHEAD=2.781967s (95.67%)
+================ N=2048 (cutoff=64) ================
+ALGO=MANUAL MODE=mpi N=2048 ranks=1 threads=1 cutoff=NA trial=1
+N=2048 ranks=1 multiplication_seconds=7.436186
+  => WHOLE=14.983775s | COMPUTE=7.436186s | IO+OVERHEAD=7.547589s (50.37%)
+ALGO=STRASSEN MODE=mpi N=2048 ranks=1 threads=1 cutoff=64 trial=1
+N=2048 ranks=1 cutoff=64 multiplication_seconds=2.564166
+  => WHOLE=8.173677s | COMPUTE=2.564166s | IO+OVERHEAD=5.609511s (68.63%)
+ALGO=MANUAL MODE=mpi N=2048 ranks=16 threads=1 cutoff=NA trial=1
+N=2048 ranks=16 multiplication_seconds=1.309130
+  => WHOLE=7.542630s | COMPUTE=1.309130s | IO+OVERHEAD=6.233500s (82.64%)
+ALGO=STRASSEN MODE=mpi N=2048 ranks=16 threads=1 cutoff=64 trial=1
+N=2048 ranks=16 cutoff=64 multiplication_seconds=0.604724
+  => WHOLE=6.625647s | COMPUTE=0.604724s | IO+OVERHEAD=6.020923s (90.87%)
+ALGO=MANUAL MODE=mpi N=2048 ranks=16 threads=1 cutoff=NA trial=2
+N=2048 ranks=16 multiplication_seconds=1.295610
+  => WHOLE=7.193856s | COMPUTE=1.295610s | IO+OVERHEAD=5.898246s (81.99%)
+ALGO=STRASSEN MODE=mpi N=2048 ranks=16 threads=1 cutoff=64 trial=2
+N=2048 ranks=16 cutoff=64 multiplication_seconds=0.603177
+  => WHOLE=6.512257s | COMPUTE=0.603177s | IO+OVERHEAD=5.909080s (90.74%)
+ALGO=MANUAL MODE=mpi N=2048 ranks=16 threads=1 cutoff=NA trial=3
+N=2048 ranks=16 multiplication_seconds=1.292344
+  => WHOLE=7.097992s | COMPUTE=1.292344s | IO+OVERHEAD=5.805648s (81.79%)
+ALGO=STRASSEN MODE=mpi N=2048 ranks=16 threads=1 cutoff=64 trial=3
+N=2048 ranks=16 cutoff=64 multiplication_seconds=0.603110
+  => WHOLE=6.423974s | COMPUTE=0.603110s | IO+OVERHEAD=5.820864s (90.61%)
+ALGO=MANUAL MODE=mpi N=2048 ranks=16 threads=1 cutoff=NA trial=4
+N=2048 ranks=16 multiplication_seconds=1.311785
+  => WHOLE=7.152811s | COMPUTE=1.311785s | IO+OVERHEAD=5.841026s (81.66%)
+ALGO=STRASSEN MODE=mpi N=2048 ranks=16 threads=1 cutoff=64 trial=4
+N=2048 ranks=16 cutoff=64 multiplication_seconds=0.617602
+  => WHOLE=6.539960s | COMPUTE=0.617602s | IO+OVERHEAD=5.922358s (90.56%)
+ALGO=MANUAL MODE=mpi N=2048 ranks=16 threads=1 cutoff=NA trial=5
+N=2048 ranks=16 multiplication_seconds=1.310014
+  => WHOLE=7.290076s | COMPUTE=1.310014s | IO+OVERHEAD=5.980062s (82.03%)
+ALGO=STRASSEN MODE=mpi N=2048 ranks=16 threads=1 cutoff=64 trial=5
+N=2048 ranks=16 cutoff=64 multiplication_seconds=0.604343
+  => WHOLE=6.428050s | COMPUTE=0.604343s | IO+OVERHEAD=5.823707s (90.60%)
+================ N=4096 (cutoff=64) ================
+ALGO=MANUAL MODE=mpi N=4096 ranks=1 threads=1 cutoff=NA trial=1
+N=4096 ranks=1 multiplication_seconds=59.851308
+  => WHOLE=71.095811s | COMPUTE=59.851308s | IO+OVERHEAD=11.244503s (15.82%)
+ALGO=STRASSEN MODE=mpi N=4096 ranks=1 threads=1 cutoff=64 trial=1
+N=4096 ranks=1 cutoff=64 multiplication_seconds=17.186979
+  => WHOLE=26.002056s | COMPUTE=17.186979s | IO+OVERHEAD=8.815077s (33.90%)
+ALGO=MANUAL MODE=mpi N=4096 ranks=16 threads=1 cutoff=NA trial=1
+N=4096 ranks=16 multiplication_seconds=9.324759
+  => WHOLE=18.464125s | COMPUTE=9.324759s | IO+OVERHEAD=9.139366s (49.50%)
+ALGO=STRASSEN MODE=mpi N=4096 ranks=16 threads=1 cutoff=64 trial=1
+N=4096 ranks=16 cutoff=64 multiplication_seconds=3.586144
+  => WHOLE=12.766760s | COMPUTE=3.586144s | IO+OVERHEAD=9.180616s (71.91%)
+ALGO=MANUAL MODE=mpi N=4096 ranks=16 threads=1 cutoff=NA trial=2
+N=4096 ranks=16 multiplication_seconds=9.350335
+  => WHOLE=18.471415s | COMPUTE=9.350335s | IO+OVERHEAD=9.121080s (49.38%)
+ALGO=STRASSEN MODE=mpi N=4096 ranks=16 threads=1 cutoff=64 trial=2
+N=4096 ranks=16 cutoff=64 multiplication_seconds=3.504572
+  => WHOLE=12.863772s | COMPUTE=3.504572s | IO+OVERHEAD=9.359200s (72.76%)
+ALGO=MANUAL MODE=mpi N=4096 ranks=16 threads=1 cutoff=NA trial=3
+N=4096 ranks=16 multiplication_seconds=9.300293
+  => WHOLE=18.297960s | COMPUTE=9.300293s | IO+OVERHEAD=8.997667s (49.17%)
+ALGO=STRASSEN MODE=mpi N=4096 ranks=16 threads=1 cutoff=64 trial=3
+N=4096 ranks=16 cutoff=64 multiplication_seconds=3.641132
+  => WHOLE=12.788005s | COMPUTE=3.641132s | IO+OVERHEAD=9.146873s (71.53%)
+ALGO=MANUAL MODE=mpi N=4096 ranks=16 threads=1 cutoff=NA trial=4
+N=4096 ranks=16 multiplication_seconds=9.292605
+  => WHOLE=18.424372s | COMPUTE=9.292605s | IO+OVERHEAD=9.131767s (49.56%)
+ALGO=STRASSEN MODE=mpi N=4096 ranks=16 threads=1 cutoff=64 trial=4
+N=4096 ranks=16 cutoff=64 multiplication_seconds=3.611113
+  => WHOLE=12.916251s | COMPUTE=3.611113s | IO+OVERHEAD=9.305138s (72.04%)
+ALGO=MANUAL MODE=mpi N=4096 ranks=16 threads=1 cutoff=NA trial=5
+N=4096 ranks=16 multiplication_seconds=9.339198
+  => WHOLE=18.747662s | COMPUTE=9.339198s | IO+OVERHEAD=9.408464s (50.18%)
+ALGO=STRASSEN MODE=mpi N=4096 ranks=16 threads=1 cutoff=64 trial=5
+N=4096 ranks=16 cutoff=64 multiplication_seconds=3.686228
+  => WHOLE=12.813961s | COMPUTE=3.686228s | IO+OVERHEAD=9.127733s (71.23%)
+==========================================================
+Total Job Wall Time: 470s | CSV saved: /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/whole_mpi_10452_node1-node21.csv
+End: Sun Nov 29 03:19:30 PM +07 2026
+==========================================================

@@ -1,0 +1,234 @@
+==================================================================
+CORRECTNESS VERIFICATION SUITE (NAIVE & STRASSEN)
+Job ID: 10480 | Nodes: node1-node15 | Start: Sun Nov 29 04:23:55 PM +07 2026
+Sizes: 100 127 256 300 333 | Default Strassen Cutoff: 64
+Configs: OpenMP=4T | MPI=4R | Hybrid=4Rx2T
+CSV Summary: /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/correctness_summary_10480_node1-node15.csv
+==================================================================
+=== STEP 1: PREPARE INPUT MATRICES ===
+[GEN] Generating A.csv and B.csv for N=100 ...
+[GEN] Generating A.csv and B.csv for N=127 ...
+[OK ] Reusing existing inputs/N256
+[GEN] Generating A.csv and B.csv for N=300 ...
+[GEN] Generating A.csv and B.csv for N=333 ...
+
+=== STEP 2: RUNNING CORRECTNESS CHECKS ACROSS ALL SIZES ===
+
+==================== MATRIX N=100 (even_non_pow2) ====================
+------------------------------------------------------------------
+[PASS    ] N=100 (even_non_pow2) | omp    | MANUAL   | 1R x 4T | cutoff=NA  | 0.0193s
+threads=4
+N=100 multiplication_seconds=0.001016
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=100 (even_non_pow2) | omp    | STRASSEN | 1R x 4T | cutoff=64  | 0.0208s
+N=100 cutoff=64 multiplication_seconds=0.001387
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=100 (even_non_pow2) | mpi    | MANUAL   | 4R x 1T | cutoff=NA  | 1.2732s
+N=100 ranks=4 multiplication_seconds=0.022417
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=100 (even_non_pow2) | mpi    | STRASSEN | 4R x 1T | cutoff=64  | 1.2679s
+N=100 ranks=4 cutoff=64 multiplication_seconds=0.003095
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=100 (even_non_pow2) | hybrid | MANUAL   | 4R x 2T | cutoff=NA  | 1.5464s
+threads_per_rank=2
+N=100 ranks=4 multiplication_seconds=0.025838
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=100 (even_non_pow2) | hybrid | STRASSEN | 4R x 2T | cutoff=64  | 1.4135s
+threads_per_rank=2
+N=100 ranks=4 cutoff=64 multiplication_seconds=0.003069
+Correctness check: PASS
+
+==================== MATRIX N=127 (odd_non_pow2) ====================
+------------------------------------------------------------------
+[PASS    ] N=127 (odd_non_pow2 ) | omp    | MANUAL   | 1R x 4T | cutoff=NA  | 0.0255s
+threads=4
+N=127 multiplication_seconds=0.001193
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=127 (odd_non_pow2 ) | omp    | STRASSEN | 1R x 4T | cutoff=64  | 0.0265s
+N=127 cutoff=64 multiplication_seconds=0.004258
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=127 (odd_non_pow2 ) | mpi    | MANUAL   | 4R x 1T | cutoff=NA  | 1.4427s
+N=127 ranks=4 multiplication_seconds=0.023378
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=127 (odd_non_pow2 ) | mpi    | STRASSEN | 4R x 1T | cutoff=64  | 1.3871s
+N=127 ranks=4 cutoff=64 multiplication_seconds=0.003524
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=127 (odd_non_pow2 ) | hybrid | MANUAL   | 4R x 2T | cutoff=NA  | 1.3990s
+threads_per_rank=2
+N=127 ranks=4 multiplication_seconds=0.029548
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=127 (odd_non_pow2 ) | hybrid | STRASSEN | 4R x 2T | cutoff=64  | 1.4433s
+threads_per_rank=2
+N=127 ranks=4 cutoff=64 multiplication_seconds=0.003060
+Correctness check: PASS
+
+==================== MATRIX N=256 (power_of_2) ====================
+------------------------------------------------------------------
+[PASS    ] N=256 (power_of_2   ) | omp    | MANUAL   | 1R x 4T | cutoff=NA  | 0.0784s
+threads=4
+N=256 multiplication_seconds=0.008236
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=256 (power_of_2   ) | omp    | STRASSEN | 1R x 4T | cutoff=64  | 0.1005s
+N=256 cutoff=64 multiplication_seconds=0.008698
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=256 (power_of_2   ) | mpi    | MANUAL   | 4R x 1T | cutoff=NA  | 1.5039s
+N=256 ranks=4 multiplication_seconds=0.046242
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=256 (power_of_2   ) | mpi    | STRASSEN | 4R x 1T | cutoff=64  | 1.5689s
+N=256 ranks=4 cutoff=64 multiplication_seconds=0.010731
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=256 (power_of_2   ) | hybrid | MANUAL   | 4R x 2T | cutoff=NA  | 1.4587s
+threads_per_rank=2
+N=256 ranks=4 multiplication_seconds=0.029196
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=256 (power_of_2   ) | hybrid | STRASSEN | 4R x 2T | cutoff=64  | 1.4048s
+threads_per_rank=2
+N=256 ranks=4 cutoff=64 multiplication_seconds=0.010131
+Correctness check: PASS
+
+==================== MATRIX N=300 (even_non_pow2) ====================
+------------------------------------------------------------------
+[PASS    ] N=300 (even_non_pow2) | omp    | MANUAL   | 1R x 4T | cutoff=NA  | 0.1083s
+threads=4
+N=300 multiplication_seconds=0.011641
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=300 (even_non_pow2) | omp    | STRASSEN | 1R x 4T | cutoff=64  | 0.1453s
+N=300 cutoff=64 multiplication_seconds=0.047705
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=300 (even_non_pow2) | mpi    | MANUAL   | 4R x 1T | cutoff=NA  | 1.6398s
+N=300 ranks=4 multiplication_seconds=0.045227
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=300 (even_non_pow2) | mpi    | STRASSEN | 4R x 1T | cutoff=64  | 1.5344s
+N=300 ranks=4 cutoff=64 multiplication_seconds=0.021952
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=300 (even_non_pow2) | hybrid | MANUAL   | 4R x 2T | cutoff=NA  | 1.4023s
+threads_per_rank=2
+N=300 ranks=4 multiplication_seconds=0.050111
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=300 (even_non_pow2) | hybrid | STRASSEN | 4R x 2T | cutoff=64  | 1.3450s
+threads_per_rank=2
+N=300 ranks=4 cutoff=64 multiplication_seconds=0.028456
+Correctness check: PASS
+
+==================== MATRIX N=333 (odd_non_pow2) ====================
+------------------------------------------------------------------
+[PASS    ] N=333 (odd_non_pow2 ) | omp    | MANUAL   | 1R x 4T | cutoff=NA  | 0.1418s
+threads=4
+N=333 multiplication_seconds=0.012031
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=333 (odd_non_pow2 ) | omp    | STRASSEN | 1R x 4T | cutoff=64  | 0.1680s
+N=333 cutoff=64 multiplication_seconds=0.042425
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=333 (odd_non_pow2 ) | mpi    | MANUAL   | 4R x 1T | cutoff=NA  | 1.4948s
+N=333 ranks=4 multiplication_seconds=0.040640
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=333 (odd_non_pow2 ) | mpi    | STRASSEN | 4R x 1T | cutoff=64  | 1.4186s
+N=333 ranks=4 cutoff=64 multiplication_seconds=0.022618
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=333 (odd_non_pow2 ) | hybrid | MANUAL   | 4R x 2T | cutoff=NA  | 1.4705s
+threads_per_rank=2
+N=333 ranks=4 multiplication_seconds=0.033074
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=333 (odd_non_pow2 ) | hybrid | STRASSEN | 4R x 2T | cutoff=64  | 1.3566s
+threads_per_rank=2
+N=333 ranks=4 cutoff=64 multiplication_seconds=0.031861
+Correctness check: PASS
+
+=== STEP 3: STRASSEN CUTOFF BOUNDARY CHECKS (N=256) ===
+------------------------------------------------------------------
+[PASS    ] N=256 (power_of_2   ) | omp    | STRASSEN | 1R x 4T | cutoff=128 | 0.0657s
+N=256 cutoff=128 multiplication_seconds=0.007723
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=256 (power_of_2   ) | mpi    | STRASSEN | 4R x 1T | cutoff=128 | 1.3766s
+N=256 ranks=4 cutoff=128 multiplication_seconds=0.011270
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=256 (power_of_2   ) | hybrid | STRASSEN | 4R x 2T | cutoff=128 | 1.3357s
+threads_per_rank=2
+N=256 ranks=4 cutoff=128 multiplication_seconds=0.012434
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=256 (power_of_2   ) | omp    | STRASSEN | 1R x 4T | cutoff=256 | 0.0881s
+N=256 cutoff=256 multiplication_seconds=0.018280
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=256 (power_of_2   ) | mpi    | STRASSEN | 4R x 1T | cutoff=256 | 1.5428s
+N=256 ranks=4 cutoff=256 multiplication_seconds=0.028046
+Correctness check: PASS
+------------------------------------------------------------------
+[PASS    ] N=256 (power_of_2   ) | hybrid | STRASSEN | 4R x 2T | cutoff=256 | 1.3438s
+threads_per_rank=2
+N=256 ranks=4 cutoff=256 multiplication_seconds=0.018462
+Correctness check: PASS
+
+==================================================================
+VERIFICATION SUMMARY TABLE
+==================================================================
+N    size_category  mode    algo      ranks  threads  cutoff  status  exit_code  elapsed_sec  detail
+100  even_non_pow2  omp     MANUAL    1      4        NA      PASS    0          0.0193       "Correctness check: PASS"
+100  even_non_pow2  omp     STRASSEN  1      4        64      PASS    0          0.0208       "Correctness check: PASS"
+100  even_non_pow2  mpi     MANUAL    4      1        NA      PASS    0          1.2732       "Correctness check: PASS"
+100  even_non_pow2  mpi     STRASSEN  4      1        64      PASS    0          1.2679       "Correctness check: PASS"
+100  even_non_pow2  hybrid  MANUAL    4      2        NA      PASS    0          1.5464       "Correctness check: PASS"
+100  even_non_pow2  hybrid  STRASSEN  4      2        64      PASS    0          1.4135       "Correctness check: PASS"
+127  odd_non_pow2   omp     MANUAL    1      4        NA      PASS    0          0.0255       "Correctness check: PASS"
+127  odd_non_pow2   omp     STRASSEN  1      4        64      PASS    0          0.0265       "Correctness check: PASS"
+127  odd_non_pow2   mpi     MANUAL    4      1        NA      PASS    0          1.4427       "Correctness check: PASS"
+127  odd_non_pow2   mpi     STRASSEN  4      1        64      PASS    0          1.3871       "Correctness check: PASS"
+127  odd_non_pow2   hybrid  MANUAL    4      2        NA      PASS    0          1.3990       "Correctness check: PASS"
+127  odd_non_pow2   hybrid  STRASSEN  4      2        64      PASS    0          1.4433       "Correctness check: PASS"
+256  power_of_2     omp     MANUAL    1      4        NA      PASS    0          0.0784       "Correctness check: PASS"
+256  power_of_2     omp     STRASSEN  1      4        64      PASS    0          0.1005       "Correctness check: PASS"
+256  power_of_2     mpi     MANUAL    4      1        NA      PASS    0          1.5039       "Correctness check: PASS"
+256  power_of_2     mpi     STRASSEN  4      1        64      PASS    0          1.5689       "Correctness check: PASS"
+256  power_of_2     hybrid  MANUAL    4      2        NA      PASS    0          1.4587       "Correctness check: PASS"
+256  power_of_2     hybrid  STRASSEN  4      2        64      PASS    0          1.4048       "Correctness check: PASS"
+300  even_non_pow2  omp     MANUAL    1      4        NA      PASS    0          0.1083       "Correctness check: PASS"
+300  even_non_pow2  omp     STRASSEN  1      4        64      PASS    0          0.1453       "Correctness check: PASS"
+300  even_non_pow2  mpi     MANUAL    4      1        NA      PASS    0          1.6398       "Correctness check: PASS"
+300  even_non_pow2  mpi     STRASSEN  4      1        64      PASS    0          1.5344       "Correctness check: PASS"
+300  even_non_pow2  hybrid  MANUAL    4      2        NA      PASS    0          1.4023       "Correctness check: PASS"
+300  even_non_pow2  hybrid  STRASSEN  4      2        64      PASS    0          1.3450       "Correctness check: PASS"
+333  odd_non_pow2   omp     MANUAL    1      4        NA      PASS    0          0.1418       "Correctness check: PASS"
+333  odd_non_pow2   omp     STRASSEN  1      4        64      PASS    0          0.1680       "Correctness check: PASS"
+333  odd_non_pow2   mpi     MANUAL    4      1        NA      PASS    0          1.4948       "Correctness check: PASS"
+333  odd_non_pow2   mpi     STRASSEN  4      1        64      PASS    0          1.4186       "Correctness check: PASS"
+333  odd_non_pow2   hybrid  MANUAL    4      2        NA      PASS    0          1.4705       "Correctness check: PASS"
+333  odd_non_pow2   hybrid  STRASSEN  4      2        64      PASS    0          1.3566       "Correctness check: PASS"
+256  power_of_2     omp     STRASSEN  1      4        128     PASS    0          0.0657       "Correctness check: PASS"
+256  power_of_2     mpi     STRASSEN  4      1        128     PASS    0          1.3766       "Correctness check: PASS"
+256  power_of_2     hybrid  STRASSEN  4      2        128     PASS    0          1.3357       "Correctness check: PASS"
+256  power_of_2     omp     STRASSEN  1      4        256     PASS    0          0.0881       "Correctness check: PASS"
+256  power_of_2     mpi     STRASSEN  4      1        256     PASS    0          1.5428       "Correctness check: PASS"
+256  power_of_2     hybrid  STRASSEN  4      2        256     PASS    0          1.3438       "Correctness check: PASS"
+==================================================================
+TOTAL: 36 | PASS: 36 | FAIL: 0
+Total Wall Time: 40s | CSV saved: /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/correctness_summary_10480_node1-node15.csv
+End: Sun Nov 29 04:24:33 PM +07 2026
+==================================================================

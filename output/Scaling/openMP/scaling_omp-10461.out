@@ -1,0 +1,40 @@
+==========================================================
+OpenMP Strong Scaling: N=2048 | Node: node21
+Threads sweep: 1, 2, 4, 8, 16 | Cutoff: 128
+==========================================================
+--- TESTING WITH THREADS=1 ---
+MANUAL T=1 trial=1 sec=6.518370
+STRASSEN T=1 trial=1 sec=2.394856
+MANUAL T=1 trial=2 sec=6.450737
+STRASSEN T=1 trial=2 sec=2.376282
+MANUAL T=1 trial=3 sec=6.555474
+STRASSEN T=1 trial=3 sec=2.377143
+--- TESTING WITH THREADS=2 ---
+MANUAL T=2 trial=1 sec=3.711241
+STRASSEN T=2 trial=1 sec=1.411507
+MANUAL T=2 trial=2 sec=3.639239
+STRASSEN T=2 trial=2 sec=1.342365
+MANUAL T=2 trial=3 sec=3.708018
+STRASSEN T=2 trial=3 sec=1.405196
+--- TESTING WITH THREADS=4 ---
+MANUAL T=4 trial=1 sec=2.094355
+STRASSEN T=4 trial=1 sec=0.813674
+MANUAL T=4 trial=2 sec=2.101825
+STRASSEN T=4 trial=2 sec=0.801398
+MANUAL T=4 trial=3 sec=2.090070
+STRASSEN T=4 trial=3 sec=0.806707
+--- TESTING WITH THREADS=8 ---
+MANUAL T=8 trial=1 sec=1.221210
+STRASSEN T=8 trial=1 sec=0.500730
+MANUAL T=8 trial=2 sec=1.187023
+STRASSEN T=8 trial=2 sec=0.491624
+MANUAL T=8 trial=3 sec=1.242410
+STRASSEN T=8 trial=3 sec=0.502049
+--- TESTING WITH THREADS=16 ---
+MANUAL T=16 trial=1 sec=0.584676
+STRASSEN T=16 trial=1 sec=0.293038
+MANUAL T=16 trial=2 sec=0.570501
+STRASSEN T=16 trial=2 sec=0.294083
+MANUAL T=16 trial=3 sec=0.571690
+STRASSEN T=16 trial=3 sec=0.288465
+Done! CSV saved to /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/scaling_omp_N2048_10461.csv

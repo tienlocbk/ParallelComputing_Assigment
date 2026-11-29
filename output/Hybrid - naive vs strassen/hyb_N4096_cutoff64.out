@@ -1,0 +1,49 @@
+==========================================================
+Job ID: 10351 | Start: Sun Nov 29 09:51:59 AM +07 2026
+Matrix Size: N=4096 | Layout: 4 ranks x 4 threads (16 cores)
+Nodes allocated:
+node1
+node3
+==========================================================
+--- 1 RANK x 1 THREAD (1 TRIAL BASELINE) ---
+ALGO=MANUAL MODE=HYBRID N=4096 ranks=1 threads=1 trial=1
+threads_per_rank=1
+N=4096 ranks=1 multiplication_seconds=71.560422
+ALGO=STRASSEN MODE=HYBRID N=4096 ranks=1 threads=1 cutoff=64 trial=1
+threads_per_rank=1
+N=4096 ranks=1 cutoff=64 multiplication_seconds=17.217742
+--- 4 RANKS x 4 THREADS (5 TRIALS) ---
+ALGO=MANUAL MODE=HYBRID N=4096 ranks=4 threads=4 trial=1
+threads_per_rank=4
+N=4096 ranks=4 multiplication_seconds=5.888113
+ALGO=STRASSEN MODE=HYBRID N=4096 ranks=4 threads=4 cutoff=64 trial=1
+threads_per_rank=4
+N=4096 ranks=4 cutoff=64 multiplication_seconds=3.230103
+ALGO=MANUAL MODE=HYBRID N=4096 ranks=4 threads=4 trial=2
+threads_per_rank=4
+N=4096 ranks=4 multiplication_seconds=5.793789
+ALGO=STRASSEN MODE=HYBRID N=4096 ranks=4 threads=4 cutoff=64 trial=2
+threads_per_rank=4
+N=4096 ranks=4 cutoff=64 multiplication_seconds=3.138360
+ALGO=MANUAL MODE=HYBRID N=4096 ranks=4 threads=4 trial=3
+threads_per_rank=4
+N=4096 ranks=4 multiplication_seconds=5.886387
+ALGO=STRASSEN MODE=HYBRID N=4096 ranks=4 threads=4 cutoff=64 trial=3
+threads_per_rank=4
+N=4096 ranks=4 cutoff=64 multiplication_seconds=3.142834
+ALGO=MANUAL MODE=HYBRID N=4096 ranks=4 threads=4 trial=4
+threads_per_rank=4
+N=4096 ranks=4 multiplication_seconds=5.448457
+ALGO=STRASSEN MODE=HYBRID N=4096 ranks=4 threads=4 cutoff=64 trial=4
+threads_per_rank=4
+N=4096 ranks=4 cutoff=64 multiplication_seconds=3.171530
+ALGO=MANUAL MODE=HYBRID N=4096 ranks=4 threads=4 trial=5
+threads_per_rank=4
+N=4096 ranks=4 multiplication_seconds=7.128107
+ALGO=STRASSEN MODE=HYBRID N=4096 ranks=4 threads=4 cutoff=64 trial=5
+threads_per_rank=4
+N=4096 ranks=4 cutoff=64 multiplication_seconds=3.444072
+==========================================================
+Total Whole Time: 241 seconds (4 min 1 sec)
+End: Sun Nov 29 09:55:59 AM +07 2026
+==========================================================
