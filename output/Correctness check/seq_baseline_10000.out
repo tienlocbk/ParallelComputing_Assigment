@@ -1,0 +1,18 @@
+==========================================================
+Sequential Baseline (1 Core) | Job ID: 10473
+Node: node1 | Start: Sun Nov 29 03:59:52 PM +07 2026
+Sizes: 10000 | Trials: 1 | Cutoff: 256
+CSV Output: /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/seq_baseline_10473_node1.csv
+--- CPU Info ---
+Model name:                              Intel(R) Xeon(R) CPU E5-2680 v3 @ 2.50GHz
+L2 cache:                                6 MiB (24 instances)
+L3 cache:                                60 MiB (2 instances)
+==========================================================
+================ N=10000 (cutoff=256) ================
+SEQ | ALGO=MANUAL | N=10000 | cutoff=NA | trial=1 => WHOLE=1203.446614s | COMPUTE=1176.921073s | IO=26.525541s (2.20%) | 1.699 GFLOP/s
+SEQ | ALGO=STRASSEN | N=10000 | cutoff=256 | trial=1 => WHOLE=1085.530846s | COMPUTE=1059.736342s | IO=25.794504s (2.38%) | 1.887 GFLOP/s
+==========================================================
+Total Job Wall Time: 2290s (38m 10s)
+CSV saved: /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/seq_baseline_10473_node1.csv
+End: Sun Nov 29 04:38:01 PM +07 2026
+==========================================================

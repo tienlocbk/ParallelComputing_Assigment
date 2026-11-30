@@ -1,0 +1,45 @@
+==========================================================
+Job ID: 10445 | Node: node21 | Start: Sun Nov 29 02:50:51 PM +07 2026
+Sizes: 10000 | Threads: 16 | Cutoff: 256
+CSV: /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/whole_omp_10445_node21.csv
+==========================================================
+================ N=10000 (cutoff=256) ================
+ALGO=MANUAL MODE=OMP N=10000 threads=16 cutoff=NA trial=1
+threads=16
+N=10000 multiplication_seconds=114.668164
+  => WHOLE=140.776947s | COMPUTE=114.668164s | IO+OVERHEAD=26.108783s (18.55%)
+ALGO=STRASSEN MODE=OMP N=10000 threads=16 cutoff=256 trial=1
+N=10000 cutoff=256 multiplication_seconds=88.740724
+  => WHOLE=111.627832s | COMPUTE=88.740724s | IO+OVERHEAD=22.887108s (20.50%)
+ALGO=MANUAL MODE=OMP N=10000 threads=16 cutoff=NA trial=2
+threads=16
+N=10000 multiplication_seconds=114.897455
+  => WHOLE=137.972369s | COMPUTE=114.897455s | IO+OVERHEAD=23.074914s (16.72%)
+ALGO=STRASSEN MODE=OMP N=10000 threads=16 cutoff=256 trial=2
+N=10000 cutoff=256 multiplication_seconds=88.440387
+  => WHOLE=111.203839s | COMPUTE=88.440387s | IO+OVERHEAD=22.763452s (20.47%)
+ALGO=MANUAL MODE=OMP N=10000 threads=16 cutoff=NA trial=3
+threads=16
+N=10000 multiplication_seconds=109.103241
+  => WHOLE=132.189410s | COMPUTE=109.103241s | IO+OVERHEAD=23.086169s (17.46%)
+ALGO=STRASSEN MODE=OMP N=10000 threads=16 cutoff=256 trial=3
+N=10000 cutoff=256 multiplication_seconds=86.408254
+  => WHOLE=109.270941s | COMPUTE=86.408254s | IO+OVERHEAD=22.862687s (20.92%)
+ALGO=MANUAL MODE=OMP N=10000 threads=16 cutoff=NA trial=4
+threads=16
+N=10000 multiplication_seconds=111.453396
+  => WHOLE=134.600750s | COMPUTE=111.453396s | IO+OVERHEAD=23.147354s (17.20%)
+ALGO=STRASSEN MODE=OMP N=10000 threads=16 cutoff=256 trial=4
+N=10000 cutoff=256 multiplication_seconds=88.430311
+  => WHOLE=111.340061s | COMPUTE=88.430311s | IO+OVERHEAD=22.909750s (20.58%)
+ALGO=MANUAL MODE=OMP N=10000 threads=16 cutoff=NA trial=5
+threads=16
+N=10000 multiplication_seconds=113.430150
+  => WHOLE=136.422684s | COMPUTE=113.430150s | IO+OVERHEAD=22.992534s (16.85%)
+ALGO=STRASSEN MODE=OMP N=10000 threads=16 cutoff=256 trial=5
+N=10000 cutoff=256 multiplication_seconds=88.148615
+  => WHOLE=110.889658s | COMPUTE=88.148615s | IO+OVERHEAD=22.741043s (20.51%)
+==========================================================
+Total Job Wall Time: 1237s | CSV saved: /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/whole_omp_10445_node21.csv
+End: Sun Nov 29 03:11:28 PM +07 2026
+==========================================================

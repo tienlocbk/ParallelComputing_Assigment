@@ -1,0 +1,31 @@
+==========================================================
+Job ID: 10293 | Node: node1.supernodexp.hpc | Start: Sun Nov 29 07:39:25 AM +07 2026
+Matrix Size: N=10000 | Max Threads: 16
+==========================================================
+--- 16 THREADS (5 TRIALS) ---
+ALGO=MANUAL MODE=OMP N=10000 threads=16 trial=1
+threads=16
+N=10000 multiplication_seconds=110.996747
+ALGO=STRASSEN MODE=OMP N=10000 threads=16 cutoff=64 trial=1
+N=10000 cutoff=64 multiplication_seconds=132.172934
+ALGO=MANUAL MODE=OMP N=10000 threads=16 trial=2
+threads=16
+N=10000 multiplication_seconds=107.058593
+ALGO=STRASSEN MODE=OMP N=10000 threads=16 cutoff=64 trial=2
+N=10000 cutoff=64 multiplication_seconds=132.774372
+ALGO=MANUAL MODE=OMP N=10000 threads=16 trial=3
+threads=16
+N=10000 multiplication_seconds=109.169835
+ALGO=STRASSEN MODE=OMP N=10000 threads=16 cutoff=64 trial=3
+N=10000 cutoff=64 multiplication_seconds=130.130531
+ALGO=MANUAL MODE=OMP N=10000 threads=16 trial=4
+threads=16
+N=10000 multiplication_seconds=109.100021
+ALGO=STRASSEN MODE=OMP N=10000 threads=16 cutoff=64 trial=4
+N=10000 cutoff=64 multiplication_seconds=132.712500
+ALGO=MANUAL MODE=OMP N=10000 threads=16 trial=5
+threads=16
+N=10000 multiplication_seconds=111.308571
+ALGO=STRASSEN MODE=OMP N=10000 threads=16 cutoff=64 trial=5
+N=10000 cutoff=64 multiplication_seconds=135.978175
+End: Sun Nov 29 08:03:51 AM +07 2026

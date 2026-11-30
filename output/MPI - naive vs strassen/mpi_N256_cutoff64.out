@@ -1,0 +1,37 @@
+==========================================================
+Job ID: 10321 | Start: Sun Nov 29 09:00:34 AM +07 2026
+Matrix Size: N=256 | Ranks: 16 (2 nodes x 8 ranks)
+Nodes allocated:
+node4
+node21
+==========================================================
+--- 1 RANK (1 TRIAL BASELINE) ---
+ALGO=MANUAL MODE=MPI N=256 ranks=1 trial=1
+N=256 ranks=1 multiplication_seconds=0.008523
+ALGO=STRASSEN MODE=MPI N=256 ranks=1 cutoff=64 trial=1
+N=256 ranks=1 cutoff=64 multiplication_seconds=0.006035
+--- 16 RANKS (5 TRIALS) ---
+ALGO=MANUAL MODE=MPI N=256 ranks=16 trial=1
+N=256 ranks=16 multiplication_seconds=0.069384
+ALGO=STRASSEN MODE=MPI N=256 ranks=16 cutoff=64 trial=1
+N=256 ranks=16 cutoff=64 multiplication_seconds=0.004706
+ALGO=MANUAL MODE=MPI N=256 ranks=16 trial=2
+N=256 ranks=16 multiplication_seconds=0.062218
+ALGO=STRASSEN MODE=MPI N=256 ranks=16 cutoff=64 trial=2
+N=256 ranks=16 cutoff=64 multiplication_seconds=0.003892
+ALGO=MANUAL MODE=MPI N=256 ranks=16 trial=3
+N=256 ranks=16 multiplication_seconds=0.056489
+ALGO=STRASSEN MODE=MPI N=256 ranks=16 cutoff=64 trial=3
+N=256 ranks=16 cutoff=64 multiplication_seconds=0.003830
+ALGO=MANUAL MODE=MPI N=256 ranks=16 trial=4
+N=256 ranks=16 multiplication_seconds=0.064224
+ALGO=STRASSEN MODE=MPI N=256 ranks=16 cutoff=64 trial=4
+N=256 ranks=16 cutoff=64 multiplication_seconds=0.012479
+ALGO=MANUAL MODE=MPI N=256 ranks=16 trial=5
+N=256 ranks=16 multiplication_seconds=0.063936
+ALGO=STRASSEN MODE=MPI N=256 ranks=16 cutoff=64 trial=5
+N=256 ranks=16 cutoff=64 multiplication_seconds=0.003903
+==========================================================
+Total Whole Time: 38 seconds (0 min 38 sec)
+End: Sun Nov 29 09:01:12 AM +07 2026
+==========================================================

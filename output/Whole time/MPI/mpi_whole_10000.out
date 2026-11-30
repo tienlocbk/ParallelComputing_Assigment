@@ -1,0 +1,40 @@
+==========================================================
+Job ID: 10453 | Nodes: node1-node15 | Start: Sun Nov 29 03:15:42 PM +07 2026
+Mode: mpi | Layout: 16 ranks x 1 threads | Cutoff: 64
+CSV: /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/whole_mpi_10453_node1-node15.csv
+==========================================================
+================ N=10000 (cutoff=64) ================
+ALGO=MANUAL MODE=mpi N=10000 ranks=16 threads=1 cutoff=NA trial=1
+N=10000 ranks=16 multiplication_seconds=103.611529
+  => WHOLE=131.083924s | COMPUTE=103.611529s | IO+OVERHEAD=27.472395s (20.96%)
+ALGO=STRASSEN MODE=mpi N=10000 ranks=16 threads=1 cutoff=64 trial=1
+N=10000 ranks=16 cutoff=64 multiplication_seconds=149.233892
+  => WHOLE=177.410937s | COMPUTE=149.233892s | IO+OVERHEAD=28.177045s (15.88%)
+ALGO=MANUAL MODE=mpi N=10000 ranks=16 threads=1 cutoff=NA trial=2
+N=10000 ranks=16 multiplication_seconds=109.529699
+  => WHOLE=137.689977s | COMPUTE=109.529699s | IO+OVERHEAD=28.160278s (20.45%)
+ALGO=STRASSEN MODE=mpi N=10000 ranks=16 threads=1 cutoff=64 trial=2
+N=10000 ranks=16 cutoff=64 multiplication_seconds=147.524164
+  => WHOLE=176.260586s | COMPUTE=147.524164s | IO+OVERHEAD=28.736422s (16.30%)
+ALGO=MANUAL MODE=mpi N=10000 ranks=16 threads=1 cutoff=NA trial=3
+N=10000 ranks=16 multiplication_seconds=122.369016
+  => WHOLE=150.116514s | COMPUTE=122.369016s | IO+OVERHEAD=27.747498s (18.48%)
+ALGO=STRASSEN MODE=mpi N=10000 ranks=16 threads=1 cutoff=64 trial=3
+N=10000 ranks=16 cutoff=64 multiplication_seconds=141.058508
+  => WHOLE=169.778482s | COMPUTE=141.058508s | IO+OVERHEAD=28.719974s (16.92%)
+ALGO=MANUAL MODE=mpi N=10000 ranks=16 threads=1 cutoff=NA trial=4
+N=10000 ranks=16 multiplication_seconds=125.207623
+  => WHOLE=152.650476s | COMPUTE=125.207623s | IO+OVERHEAD=27.442853s (17.98%)
+ALGO=STRASSEN MODE=mpi N=10000 ranks=16 threads=1 cutoff=64 trial=4
+N=10000 ranks=16 cutoff=64 multiplication_seconds=141.213427
+  => WHOLE=169.555227s | COMPUTE=141.213427s | IO+OVERHEAD=28.341800s (16.72%)
+ALGO=MANUAL MODE=mpi N=10000 ranks=16 threads=1 cutoff=NA trial=5
+N=10000 ranks=16 multiplication_seconds=125.954530
+  => WHOLE=154.048585s | COMPUTE=125.954530s | IO+OVERHEAD=28.094055s (18.24%)
+ALGO=STRASSEN MODE=mpi N=10000 ranks=16 threads=1 cutoff=64 trial=5
+N=10000 ranks=16 cutoff=64 multiplication_seconds=138.692245
+  => WHOLE=166.915223s | COMPUTE=138.692245s | IO+OVERHEAD=28.222978s (16.91%)
+==========================================================
+Total Job Wall Time: 1587s | CSV saved: /home/s2452971/ondemand/data/sys/myjobs/projects/default/1/ParallelComputing_Assigment/output/whole_mpi_10453_node1-node15.csv
+End: Sun Nov 29 03:42:08 PM +07 2026
+==========================================================

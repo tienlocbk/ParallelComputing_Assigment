@@ -1,0 +1,37 @@
+==========================================================
+Job ID: 10326 | Start: Sun Nov 29 09:04:24 AM +07 2026
+Matrix Size: N=4096 | Ranks: 16 (2 nodes x 8 ranks)
+Nodes allocated:
+node4
+node19
+==========================================================
+--- 1 RANK (1 TRIAL BASELINE) ---
+ALGO=MANUAL MODE=MPI N=4096 ranks=1 trial=1
+N=4096 ranks=1 multiplication_seconds=65.816188
+ALGO=STRASSEN MODE=MPI N=4096 ranks=1 cutoff=64 trial=1
+N=4096 ranks=1 cutoff=64 multiplication_seconds=15.587442
+--- 16 RANKS (5 TRIALS) ---
+ALGO=MANUAL MODE=MPI N=4096 ranks=16 trial=1
+N=4096 ranks=16 multiplication_seconds=9.287353
+ALGO=STRASSEN MODE=MPI N=4096 ranks=16 cutoff=64 trial=1
+N=4096 ranks=16 cutoff=64 multiplication_seconds=3.315003
+ALGO=MANUAL MODE=MPI N=4096 ranks=16 trial=2
+N=4096 ranks=16 multiplication_seconds=9.234301
+ALGO=STRASSEN MODE=MPI N=4096 ranks=16 cutoff=64 trial=2
+N=4096 ranks=16 cutoff=64 multiplication_seconds=3.324335
+ALGO=MANUAL MODE=MPI N=4096 ranks=16 trial=3
+N=4096 ranks=16 multiplication_seconds=9.313132
+ALGO=STRASSEN MODE=MPI N=4096 ranks=16 cutoff=64 trial=3
+N=4096 ranks=16 cutoff=64 multiplication_seconds=3.349267
+ALGO=MANUAL MODE=MPI N=4096 ranks=16 trial=4
+N=4096 ranks=16 multiplication_seconds=9.229897
+ALGO=STRASSEN MODE=MPI N=4096 ranks=16 cutoff=64 trial=4
+N=4096 ranks=16 cutoff=64 multiplication_seconds=3.328405
+ALGO=MANUAL MODE=MPI N=4096 ranks=16 trial=5
+N=4096 ranks=16 multiplication_seconds=9.260114
+ALGO=STRASSEN MODE=MPI N=4096 ranks=16 cutoff=64 trial=5
+N=4096 ranks=16 cutoff=64 multiplication_seconds=3.321635
+==========================================================
+Total Whole Time: 212 seconds (3 min 32 sec)
+End: Sun Nov 29 09:07:55 AM +07 2026
+==========================================================

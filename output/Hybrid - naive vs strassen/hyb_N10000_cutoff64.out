@@ -1,0 +1,42 @@
+==========================================================
+Job ID: 10352 | Start: Sun Nov 29 09:53:06 AM +07 2026
+Matrix Size: N=10000 | Layout: 4 ranks x 4 threads (16 cores)
+Nodes allocated:
+node1
+node3
+==========================================================
+--- 4 RANKS x 4 THREADS (5 TRIALS) ---
+ALGO=MANUAL MODE=HYBRID N=10000 ranks=4 threads=4 trial=1
+threads_per_rank=4
+N=10000 ranks=4 multiplication_seconds=75.455536
+ALGO=STRASSEN MODE=HYBRID N=10000 ranks=4 threads=4 cutoff=64 trial=1
+threads_per_rank=4
+N=10000 ranks=4 cutoff=64 multiplication_seconds=85.366964
+ALGO=MANUAL MODE=HYBRID N=10000 ranks=4 threads=4 trial=2
+threads_per_rank=4
+N=10000 ranks=4 multiplication_seconds=75.832523
+ALGO=STRASSEN MODE=HYBRID N=10000 ranks=4 threads=4 cutoff=64 trial=2
+threads_per_rank=4
+N=10000 ranks=4 cutoff=64 multiplication_seconds=85.439845
+ALGO=MANUAL MODE=HYBRID N=10000 ranks=4 threads=4 trial=3
+threads_per_rank=4
+N=10000 ranks=4 multiplication_seconds=75.212657
+ALGO=STRASSEN MODE=HYBRID N=10000 ranks=4 threads=4 cutoff=64 trial=3
+threads_per_rank=4
+N=10000 ranks=4 cutoff=64 multiplication_seconds=86.046465
+ALGO=MANUAL MODE=HYBRID N=10000 ranks=4 threads=4 trial=4
+threads_per_rank=4
+N=10000 ranks=4 multiplication_seconds=75.735064
+ALGO=STRASSEN MODE=HYBRID N=10000 ranks=4 threads=4 cutoff=64 trial=4
+threads_per_rank=4
+N=10000 ranks=4 cutoff=64 multiplication_seconds=84.606770
+ALGO=MANUAL MODE=HYBRID N=10000 ranks=4 threads=4 trial=5
+threads_per_rank=4
+N=10000 ranks=4 multiplication_seconds=76.433835
+ALGO=STRASSEN MODE=HYBRID N=10000 ranks=4 threads=4 cutoff=64 trial=5
+threads_per_rank=4
+N=10000 ranks=4 cutoff=64 multiplication_seconds=85.545525
+==========================================================
+Total Whole Time: 1127 seconds (18 min 47 sec)
+End: Sun Nov 29 10:11:52 AM +07 2026
+==========================================================
