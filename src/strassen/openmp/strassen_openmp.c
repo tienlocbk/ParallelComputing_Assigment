@@ -64,7 +64,7 @@ Matrix *strassen_multiply_openmp_with_leaf(const Matrix *a, const Matrix *b,
     if (size <= cutoff)
         return strassen_multiply_with_leaf(a, b, cutoff, leaf, context);
 
-    int padded = strassen_padded_size(size);
+    int padded = strassen_padded_size(size, cutoff);
     if (!padded) return NULL;
 
     Matrix *output;

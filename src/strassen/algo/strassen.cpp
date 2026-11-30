@@ -33,10 +33,17 @@ int strassen_size(const Matrix *a, const Matrix *b)
     return a->rows;
 }
 
-int strassen_padded_size(int size)
+int strassen_padded_size(int size, int cutoff)
 {
-    int padded = 1;
-    while (padded < size) padded *= 2;
+    if (size <= 0 || cutoff <= 0 || size > INT_MAX / size) return 0;
+
+    int leaf_size = size;
+    int split_factor = 1;
+    while (leaf_size > cutoff) {
+        leaf_size = (leaf_size + 1) / 2;
+        split_factor *= 2;
+    }
+    int padded = leaf_size * split_factor;
     return padded <= INT_MAX / padded ? padded : 0;
 }
 
@@ -158,7 +165,7 @@ Matrix *strassen_multiply_with_leaf(const Matrix *a, const Matrix *b, int cutoff
     if (cutoff < 1) cutoff = STRASSEN_DEFAULT_CUTOFF;
     if (size <= cutoff && !leaf) return mat_mul_naive(a, b);
 
-    int padded = size <= cutoff ? size : strassen_padded_size(size);
+    int padded = strassen_padded_size(size, cutoff);
     if (!padded) return NULL;
 
     Matrix *output = mat_create(size, size);
